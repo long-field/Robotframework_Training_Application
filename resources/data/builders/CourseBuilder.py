@@ -3,6 +3,7 @@ import uuid
 from datetime import datetime, timedelta
 from robot.api.deco import keyword
 import enum
+
 class CourseBuilder:
 
     @keyword("Generate Course")
