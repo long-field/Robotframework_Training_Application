@@ -45,8 +45,13 @@ Click Add Course Button
     Click    ${BUTTON_ADD_COURSE}
 
 Generate And Add Random Course in UI
-    [Documentation]    Create a random course using CourseBuilder and submit the form
-    ${course}=    Generate Random Course
+    ${course}   Create Random Course
+    Fill Create Course Form    ${course}
+    Click Add Course Button
+    RETURN    ${course}
+
+Generate And Add Generated Course in UI
+    ${course}   Create Faker Course
     Fill Create Course Form    ${course}
     Click Add Course Button
     RETURN    ${course}

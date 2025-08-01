@@ -1,55 +1,92 @@
+import enum
 import random
 import uuid
 from datetime import datetime, timedelta
+from faker import Faker
 from robot.api.deco import keyword
-import enum
+
+def get_random_image():
+    """Returns a random image path from a predefined list."""
+    image_paths = [
+        "resources/data/images/343Guilty.webp",
+        "resources/data/images/C-3PO.webp",
+        "resources/data/images/gunslinger.jpg",
+        "resources/data/images/major.jpeg",
+        "resources/data/images/Mona_Lisa.jpg",
+        "resources/data/images/R2D2.webp",
+        "resources/data/images/roy.jpg",
+        "resources/data/images/south-park-awesom-o-robot-mens-tri-blend-t-shirt-759731_1445x.webp",
+        "resources/data/images/terminator.webp",
+        "resources/data/images/walle.jpg"
+    ]
+    return random.choice(image_paths)
 
 class CourseBuilder:
 
-    @keyword("Generate Course")
-    def create_course(self,name, description, course_type, location, date, start, end, given_by, phonenumber, email):
-        course_name =name
-        course_description = description
-        course_type = course_type
-        course_image = "resources/data/images/Mona_Lisa.jpg"
-        course_location = location
-        course_date = date
-        course_start = start
-        course_end = end
-        course_given_by = given_by
-        course_phonenumber = phonenumber
-        course_email = email
-        return Course(course_type, course_name, course_description, course_image, course_location, course_date, course_start, course_end, course_given_by, course_phonenumber, course_email)
+    @keyword("Create Course with ${course_source}")
+    def create_course(self, course_source):
+        if course_source.lower() not in ["faker", "random"]:
+            raise ValueError("course_source must be 'faker' or 'random'")
+        if course_source.lower() == "faker":
+            return self.create_faker_course()
+        else:
+            return self.create_automated_course()
 
+    @keyword("Create Faker Course")
+    def create_faker_course(self):
+        fake = Faker()
+        course_uuid = uuid.uuid4().hex[:8]
+        course_data = {
+            "uuid":  course_uuid,
+            "name": fake.name(),
+            "description": fake.text(50),
+            "course_type": random.choice(list(CourseType)).value,
+            "image": get_random_image(),
+            "location": random.choice(list(CourseLocation)).value,
+            "date": fake.date_between(datetime.now().year, datetime.now().year+1),
+            "start": fake.time(),
+            "end": fake.time(),  # Using fake.time() again to allow different end time
+            "given_by": fake.name(),
+            "phonenumber": fake.phone_number(),
+            "email": fake.email(),
+        }
+        return Course(**course_data)
 
-    @keyword("Generate Random Course")
-    def create_random_course(self):
-        course_name = f"Automatische_test_{uuid.uuid4().hex[:8]}"
-        course_description = "Automatische_test"
-        course_type = random.choice(list(CourseType)).value
-        course_image = "resources/data/images/Mona_Lisa.jpg"
-        course_location = random.choice(list(CourseLocation)).value
-        course_date = (datetime.now() + timedelta(days=7)).strftime('%Y-%m-%d')
-        course_start = "10:00"
-        course_end = "18:00"
-        course_given_by = "Automatische_test"
-        course_phonenumber = "0496364635"
-        course_email = "Automatische@test.be"
-        return Course(course_type, course_name, course_description, course_image, course_location, course_date, course_start, course_end, course_given_by, course_phonenumber, course_email)
+    @keyword("Create Automated Course")
+    def create_automated_course(self):
+        course_uuid= uuid.uuid4().hex[:8],
+        course_data = {
+            "uuid":  course_uuid,
+            "name": "auto" + course_uuid,
+            "description": "Automation",
+            "course_type": random.choice(list(CourseType)).value,
+            "image": get_random_image(),
+            "location": random.choice(list(CourseLocation)).value,
+            "date": (datetime.now() + timedelta(days=7)).strftime('%Y-%m-%d'),
+            "start": "10:00",
+            "end": "18:00",
+            "given_by": "Automated user",
+            "phonenumber": "0496364635",
+            "email": course_uuid + "@Test.be",
+        }
+        return Course(**course_data)
+
 
 class Course:
-    def __init__(self, course_type, name, description, image, location, date, start, end, given_by, phonenumber, email):
-        self.course_name = name
-        self.course_description = description
-        self.course_type = course_type
-        self.course_image = image
-        self.course_location = location
-        self.course_date = date
-        self.course_start = start
-        self.course_end = end
-        self.course_given_by = given_by
-        self.course_phonenumber = phonenumber
-        self.course_email = email
+    def __init__(self, **kwargs):
+        self.course_uuid = kwargs.get ("uuid")
+        self.course_name = kwargs.get("name")
+        self.course_description = kwargs.get("description")
+        self.course_type = kwargs.get("course_type")
+        self.course_image = kwargs.get("image")
+        self.course_location = kwargs.get("location")
+        self.course_date = kwargs.get("date")
+        self.course_start = kwargs.get("start")
+        self.course_end = kwargs.get("end")
+        self.course_given_by = kwargs.get("given_by")
+        self.course_phonenumber = kwargs.get("phonenumber")
+        self.course_email = kwargs.get("email")
+
 
 
 class CourseLocation(enum.Enum):

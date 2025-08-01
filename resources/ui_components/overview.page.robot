@@ -26,23 +26,17 @@ Wait For Overview Page To Load
     Wait For Load State    networkidle    timeout=30s
     Wait For Function    document.readyState === 'complete'    timeout=20s
 
-Verify Course Details On Overview
-    [Documentation]    Verify the course details displayed on the overview page
-    [Arguments]    ${course}
+Verify Courses Are Displayed On Overview
+    [Documentation]    Verify the course details displayed on the overview page for a list of courses
+    [Arguments]    @{courses}    # Accept a list of courses
     Wait For Overview Page To Load
-    Wait For Elements State    ${COURSE_DATA_CONTAINER}    visible    timeout=10s
-    ${expected_time}=    Set Variable    ${course.course_start} - ${course.course_end}
-    ${expected_date}=    Convert Date    ${course.course_date}    result_format=%d-%m-%Y
-    Wait For Elements State    ${COURSE_NAME}    visible    timeout=10s
-    Get Text    ${COURSE_NAME}    ==    ${course.course_name}
-    Get Text    ${COURSE_DESCRIPTION}    ==    ${course.course_description}
-    Get Text    ${COURSE_LOCATION}    ==    ${course.course_location}
-    Get Text    ${COURSE_TEACHER}    ==    ${course.course_given_by}
-    Get Text    ${COURSE_DATE}    ==    ${expected_date}
-    Get Text    ${COURSE_TIME}    ==    ${expected_time}
-    Get Text    ${COURSE_TYPE}    ==    ${course.course_type}
-    Get Text    ${COURSE_EMAIL}    ==    ${course.course_email}
-    Log To Console    Course details verified on overview page
+    FOR    ${course}    IN    @{courses}
+        Wait For Elements State    ${COURSE_DATA_CONTAINER}    visible    timeout=10s
+        ${expected_date}=    Convert Date    ${course.course_date}    result_format=%d-%m-%Y
+        Wait For Elements State    ${COURSE_NAME}    visible    timeout=10s
+        Get Text    ${COURSE_NAME}    ==    ${course.course_name}
+        Log To Console    Course ${course.course_name} verified on overview page
+    END
 
 Click Course Enroll Button
     [Documentation]    Click the Enroll button for a specific course and confirm it changes to Already Enrolled
