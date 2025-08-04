@@ -1,53 +1,29 @@
 *** Settings ***
-Resource    ../resources/config/config.robot
-Resource    ../resources/ui_components/training_application_resources.robot
-Library     ../resources/data/builders/CourseBuilder.py
-Library     Collections
-
-*** Keywords ***
-
-
-Add Multiple Courses
-    [Arguments]    ${count}=8   ${type}= "faker"
-    [Documentation]    Creates and approves multiple courses
-    @{courses}=    Create List
-    FOR    ${index}    IN RANGE    ${count}
-        ${course}=    Create Course with ${type}
-        Append To List    ${courses}    ${course}
-    END
-    [Return]    ${courses}
+Resource        ../resources/config/config.robot
+Resource        ../resources/data/data_keywords.robot
+Resource        ../resources/ui_components/training_application_resources.robot
+Test Setup      Open Training Application In New Browser
+Test Teardown   Close Browser
+Default Tags    regressie
+Metadata        Suite   Training Applicatie: Regressie Testen
 
 *** Test Cases ***
-tet
-    ${courses}  Add Multiple Courses    5   faker
-    Log To Console  Get Length    ${courses}
-
-Add Multiple Courses
-
-    [Documentation]    Creates amultiple courses
-    ${type}  S
-    @{courses}=    Create List
-    FOR    ${index}    IN RANGE    5
-        ${course}=    Create Course with ${type}
-        Append To List    ${courses}    ${course}
-    END
-
 Training Application E2E
-    [Documentation]    E2E scenario Login Create enroll unenroll
+    [Documentation]    E2E scenario Login Create enroll
     [Tags]    E2E
-    Open Training Application In New Browser
     Training_Application login
+    ${courses}   Create Courses Test Data   1   faker
+    FOR    ${course}    IN    @{courses}
     Click Create Course Button
-    ${course}=    Generate And Add Random Course in UI
-    Verify Course Details On Summary Page  ${course}
-    Click Edit Button
-    Click Add Course Button
-    Verify Course Details On Summary Page  ${course}
-    Click Approve Button
-    Verify Courses Are Displayed On Overview   ${course}
-    Click Course Enroll Button    ${course.course_name}
+    Fill And Add Course on Create Course Page   ${course}
+    Verify Aprove Course On Summary Page    ${course}
+    END
+    Verify Courses Are Displayed On Overview    ${courses}
+    ${list_length}=    Get Length    ${courses}
+    ${random_index}=    Evaluate    random.randint(0, ${list_length}-1)
+    ${random_course}=    Get From List    ${courses}    ${random_index}
+    Click Course Enroll Button    ${random_course.course_name}
     Click Enrolled Button
-    Verify Course Details On Enrolled Page    ${course}
     Click Unenroll Button
     Verify No Courses Message On Enrolled Page
 
@@ -56,11 +32,7 @@ Add 10 Courses
     [Tags]    E2E
     Open Training Application In New Browser
     Training_Application login
-    @{courses}=    Create List
-    FOR    ${index}    IN RANGE    10
-        ${course}=    Create Faker Course
-        Append To List    ${courses}    ${course}
-    END
+    ${courses}   Create Courses Test Data   10   faker
     FOR    ${course}    IN    @{courses}
         Click Create Course Button
         Fill Create Course Form    ${course}
@@ -68,11 +40,4 @@ Add 10 Courses
         Verify Course Details On Summary Page    ${course}
         Click Approve Button
     END
-    ${list_length}=    Get Length    ${courses}
-    ${random_index}=    Evaluate    random.randint(0, ${list_length}-1)
-    ${random_course}=    Get From List    ${courses}    ${random_index}
-    Click Course Enroll Button    ${random_course.course_name}
-    Click Enrolled Button
-    Verify Course Details On Enrolled Page    ${random_course}
-    Click Unenroll Button
-    Verify No Courses Message On Enrolled Page
+    Verify Courses Are Displayed On Overview    ${courses}

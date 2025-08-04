@@ -44,15 +44,12 @@ Fill Create Course Form
 Click Add Course Button
     Click    ${BUTTON_ADD_COURSE}
 
-Generate And Add Random Course in UI
-    ${course}   Create Random Course
+Fill And Add Course on Create Course Page
+    [Documentation]     Takes a course object an fills the the form and clicks the add course button.
+    [Arguments]     ${course}
     Fill Create Course Form    ${course}
     Click Add Course Button
     RETURN    ${course}
 
-Generate And Add Generated Course in UI
-    ${course}   Create Faker Course
-    Fill Create Course Form    ${course}
-    Click Add Course Button
-    RETURN    ${course}
+
 

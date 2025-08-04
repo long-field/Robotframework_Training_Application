@@ -3,6 +3,7 @@ Library    Browser
 Library    String
 Library    DateTime
 
+
 *** Variables ***
 ${COURSE_DATA_CONTAINER}    css=.course-data
 ${COURSE_NAME}              css=#course-name
@@ -83,3 +84,9 @@ Click Discard Button
     Wait For Load State    networkidle    timeout=30s
     Wait For Function    document.readyState === 'complete'    timeout=20s
     Log To Console    Discard button clicked, page load complete
+
+Verify Aprove Course On Summary Page
+    [Documentation]    Verify and Add the course on the summary page
+    [Arguments]    ${course}
+    Verify Course Details On Summary Page    ${course}
+    Click Approve Button

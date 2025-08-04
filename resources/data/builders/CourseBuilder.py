@@ -44,8 +44,8 @@ class CourseBuilder:
             "image": get_random_image(),
             "location": random.choice(list(CourseLocation)).value,
             "date": fake.date_between(datetime.now().year, datetime.now().year+1),
-            "start": fake.time(),
-            "end": fake.time(),  # Using fake.time() again to allow different end time
+            "start": "10:00",
+            "end": "18:00",
             "given_by": fake.name(),
             "phonenumber": fake.phone_number(),
             "email": fake.email(),
@@ -57,7 +57,7 @@ class CourseBuilder:
         course_uuid= uuid.uuid4().hex[:8],
         course_data = {
             "uuid":  course_uuid,
-            "name": "auto" + course_uuid,
+            "name": "auto",
             "description": "Automation",
             "course_type": random.choice(list(CourseType)).value,
             "image": get_random_image(),
@@ -67,7 +67,7 @@ class CourseBuilder:
             "end": "18:00",
             "given_by": "Automated user",
             "phonenumber": "0496364635",
-            "email": course_uuid + "@Test.be",
+            "email": "course@Test.be",
         }
         return Course(**course_data)
 

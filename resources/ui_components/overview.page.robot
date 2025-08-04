@@ -2,46 +2,32 @@
 Library    Browser
 Library    String
 Library    DateTime
+Library    Collections
 
 *** Variables ***
-${CARD_COMPONENT_CONTAINER}         css=#card-component-container
-${NO_COURSES_MESSAGE}               css=#no-courses-message
-${NO_COURSES_TITLE}                 css=#no-courses-title
-${NO_COURSES_SUBTITLE}              css=#no-courses-subtitle
-${COURSE_DATA_CONTAINER}            css=.course-data
 ${COURSE_NAME}                      css=#course-name
-${COURSE_DESCRIPTION}               css=#course-description
-${COURSE_LOCATION}                  css=#course-location p
-${COURSE_TEACHER}                   css=#course-teacher p
-${COURSE_DATE}                      css=#course-date p
-${COURSE_TIME}                      css=#course-time p
-${COURSE_TYPE}                      css=#course-type p
-${COURSE_PHONE}                     css=#course-phone p
-${COURSE_EMAIL}                     css=#course-email p
-${COURSE_ENROLL_BUTTON}             css=[id$="-course-button"]
 
 *** Keywords ***
-Wait For Overview Page To Load
-    [Documentation]    Wait for the overview page to load
-    Wait For Load State    networkidle    timeout=30s
-    Wait For Function    document.readyState === 'complete'    timeout=20s
-
 Verify Courses Are Displayed On Overview
-    [Documentation]    Verify the course details displayed on the overview page for a list of courses
-    [Arguments]    @{courses}    # Accept a list of courses
-    Wait For Overview Page To Load
+    [Documentation]    Verify all course details displayed on the overview page for a list of courses
+    [Arguments]    ${courses}
+    ${course_elements}=    Get Elements    ${COURSE_NAME}
+    ${course_count}=    Get Length    ${course_elements}
+    ${expected_count}=    Get Length    ${courses}
+    Should Be Equal As Integers    ${course_count}    ${expected_count}    msg=Number of course elements (${course_count}) does not match expected (${expected_count})
+    Log To Console    Found ${course_count} course elements: ${course_elements}
+    ${index}=    Set Variable    0
     FOR    ${course}    IN    @{courses}
-        Wait For Elements State    ${COURSE_DATA_CONTAINER}    visible    timeout=10s
-        ${expected_date}=    Convert Date    ${course.course_date}    result_format=%d-%m-%Y
-        Wait For Elements State    ${COURSE_NAME}    visible    timeout=10s
-        Get Text    ${COURSE_NAME}    ==    ${course.course_name}
-        Log To Console    Course ${course.course_name} verified on overview page
+    ${course_list_item}=    Get Element    css=.list-item[id^="enroll-"] >> nth=${index}
+    ${course_id}=    Get Attribute    ${course_list_item}    id
+    Should Be Equal As Strings    ${course_id}    enroll-${course.course_name}    msg=Course ID mismatch for course ${index}, expected enroll-${course.course_name}, got ${course_id}
+    Log To Console    Course ${course.course_name} verification complete
+    ${index}=    Evaluate    ${index} + 1
     END
 
 Click Course Enroll Button
     [Documentation]    Click the Enroll button for a specific course and confirm it changes to Already Enrolled
     [Arguments]    ${course_name}
-    Wait For Overview Page To Load
     ${lowercase_course_name}=    Convert To Lower Case    ${course_name}
     ${enroll_button}=    Set Variable    css=[id="${lowercase_course_name}-course-button"]
     Wait For Elements State    ${enroll_button}    visible    timeout=10s
