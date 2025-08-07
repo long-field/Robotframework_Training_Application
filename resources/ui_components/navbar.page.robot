@@ -1,5 +1,5 @@
 *** Settings ***
-Library    Browser
+Resource   ../config/config.robot
 
 *** Variables ***
 ${NAVBAR}                   css=#navBar

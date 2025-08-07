@@ -4,8 +4,8 @@ Library     Collections
 
 *** Keywords ***
 Create Courses Test Data
-    [Arguments]    ${count}=1   ${type}= "faker"
-    [Documentation]    DEFAULT IS 1 and faker. ---> Creates multiple courses, arguments are (amount,type) type "faker" or "automated"
+    [Arguments]    ${count}=1
+    [Documentation]
     @{courses}=    Create List
     FOR    ${index}    IN RANGE   ${count}
         ${course}=    Create Faker Course

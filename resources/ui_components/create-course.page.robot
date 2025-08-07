@@ -1,7 +1,5 @@
 *** Settings ***
-Library    ../data/builders/CourseBuilder.py
-Library    Browser
-Library    String
+Resource   ../config/config.robot
 
 *** Variables ***
 ${CREATE_COURSE_FORM_CARD}  css=#create-course-form-card

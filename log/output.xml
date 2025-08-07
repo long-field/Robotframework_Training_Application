@@ -1,29 +1,37 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<robot generator="Robot 7.3.2 (Python 3.12.6 on darwin)" generated="2025-08-04T17:53:35.348623" rpa="false" schemaversion="5">
+<robot generator="Robot 7.3.2 (Python 3.12.6 on darwin)" generated="2025-08-06T16:47:57.433021" rpa="false" schemaversion="5">
 <suite id="s1" name="Training Application.Ui" source="/Users/dietervanlangenaker/IdeaProjects/Training App/tests/training_application.ui.robot">
-<test id="s1-t1" name="Training Application E2E" line="11">
+<test id="s1-t1" name="Training Application E2E" line="9">
 <kw name="Open Training Application In New Browser" owner="config" type="SETUP">
 <kw name="Log To Console" owner="BuiltIn">
 <arg>🛠️ Setting up browser with headless=${headless}, devtools=${devtools}, slowMo=${slowMo}, maximize=${maximize} 🛠️</arg>
 <doc>Logs the given message to the console.</doc>
-<status status="PASS" start="2025-08-04T17:53:35.695068" elapsed="0.000413"/>
+<status status="PASS" start="2025-08-06T16:47:57.844029" elapsed="0.000526"/>
 </kw>
 <kw name="New Browser" owner="Browser">
-<msg time="2025-08-04T17:53:35.696641" level="INFO">{"browser": "chromium", "headless": false, "args": ["--start-maximized"], "chromiumSandbox": false, "devtools": false, "handleSIGHUP": true, "handleSIGINT": true, "handleSIGTERM": true, "slowMo": 0.0, "timeout": 30000.0, "tracesDir": "/Users/dietervanlangenaker/IdeaProjects/Training App/log/browser/traces/temp/d55d377e-9dce-4c1d-a79b-a91b95c60f66"}</msg>
-<msg time="2025-08-04T17:53:35.730070" level="INFO">Starting Browser process /Users/dietervanlangenaker/IdeaProjects/Training App/.venv/lib/python3.12/site-packages/Browser/wrapper/index.js using at 127.0.0.1:62407</msg>
-<msg time="2025-08-04T17:53:37.724210" level="INFO">Successfully created browser with options: {"browser":"chromium","headless":false,"args":["--start-maximized"],"chromiumSandbox":false,"devtools":false,"handleSIGHUP":true,"handleSIGINT":true,"handleSIGTERM":true,"slowMo":0,"timeout":30000,"tracesDir":"/Users/dietervanlangenaker/IdeaProjects/Training App/log/browser/traces/temp/d55d377e-9dce-4c1d-a79b-a91b95c60f66"}</msg>
+<msg time="2025-08-06T16:47:57.846021" level="INFO">{"browser": "chromium", "headless": false, "args": ["--start-maximized"], "chromiumSandbox": false, "devtools": false, "handleSIGHUP": true, "handleSIGINT": true, "handleSIGTERM": true, "slowMo": 0.0, "timeout": 30000.0, "tracesDir": "/Users/dietervanlangenaker/IdeaProjects/Training App/log/browser/traces/temp/20e9eaa6-3b84-4060-a4c4-3244cd72394d"}</msg>
+<msg time="2025-08-06T16:47:57.885738" level="INFO">Starting Browser process /Users/dietervanlangenaker/IdeaProjects/Training App/.venv/lib/python3.12/site-packages/Browser/wrapper/index.js using at 127.0.0.1:54929</msg>
+<msg time="2025-08-06T16:48:00.363057" level="INFO">Successfully created browser with options: {"browser":"chromium","headless":false,"args":["--start-maximized"],"chromiumSandbox":false,"devtools":false,"handleSIGHUP":true,"handleSIGINT":true,"handleSIGTERM":true,"slowMo":0,"timeout":30000,"tracesDir":"/Users/dietervanlangenaker/IdeaProjects/Training App/log/browser/traces/temp/20e9eaa6-3b84-4060-a4c4-3244cd72394d"}</msg>
 <arg>browser=chromium</arg>
 <arg>headless=${headless}</arg>
 <arg>devtools=${devtools}</arg>
 <arg>slowMo=${slowMo}</arg>
 <arg>args=["--start-maximized"]</arg>
+<arg>timeout=30s</arg>
 <tag>BrowserControl</tag>
 <tag>Setter</tag>
 <doc>Create a new playwright Browser with specified options.</doc>
-<status status="PASS" start="2025-08-04T17:53:35.695700" elapsed="2.029375"/>
+<status status="PASS" start="2025-08-06T16:47:57.844823" elapsed="2.519203"/>
+</kw>
+<kw name="Set Browser Timeout" owner="Browser">
+<arg>timeout=40s</arg>
+<tag>Config</tag>
+<tag>Setter</tag>
+<doc>Sets the timeout used by most input and getter keywords.</doc>
+<status status="PASS" start="2025-08-06T16:48:00.365161" elapsed="0.004768"/>
 </kw>
 <kw name="New Context" owner="Browser">
-<msg time="2025-08-04T17:53:37.729416" level="INFO">{
+<msg time="2025-08-06T16:48:00.373129" level="INFO">{
   "acceptDownloads": true,
   "bypassCSP": false,
   "forcedColors": "none",
@@ -34,78 +42,78 @@
   "serviceWorkers": "allow",
   "viewport": null
 }</msg>
-<msg time="2025-08-04T17:53:37.762177" level="INFO">Successfully created context. </msg>
-<msg time="2025-08-04T17:53:37.762365" level="INFO">{'acceptDownloads': True, 'bypassCSP': False, 'forcedColors': 'none', 'ignoreHTTPSErrors': False, 'javaScriptEnabled': True, 'offline': False, 'reducedMotion': 'no-preference', 'serviceWorkers': 'allow', 'viewport': None}</msg>
+<msg time="2025-08-06T16:48:00.402550" level="INFO">Successfully created context. </msg>
+<msg time="2025-08-06T16:48:00.402740" level="INFO">{'acceptDownloads': True, 'bypassCSP': False, 'forcedColors': 'none', 'ignoreHTTPSErrors': False, 'javaScriptEnabled': True, 'offline': False, 'reducedMotion': 'no-preference', 'serviceWorkers': 'allow', 'viewport': None}</msg>
 <arg>viewport=${None}</arg>
 <tag>BrowserControl</tag>
 <tag>Setter</tag>
 <doc>Create a new BrowserContext with specified options.</doc>
-<status status="PASS" start="2025-08-04T17:53:37.725715" elapsed="0.036815"/>
+<status status="PASS" start="2025-08-06T16:48:00.370291" elapsed="0.032771"/>
 </kw>
 <kw name="New Page" owner="Browser">
-<msg time="2025-08-04T17:53:39.550564" level="INFO">Successfully initialized new page object and opened url: http://training-frontend-angular.s3-website-eu-west-1.amazonaws.com/</msg>
+<msg time="2025-08-06T16:48:04.998811" level="INFO">Successfully initialized new page object and opened url: http://training-frontend-angular.s3-website-eu-west-1.amazonaws.com/</msg>
 <arg>${TRAINING_APPLICATION_URL}</arg>
 <tag>BrowserControl</tag>
 <tag>Setter</tag>
 <doc>Open a new Page.</doc>
-<status status="PASS" start="2025-08-04T17:53:37.762865" elapsed="1.788081"/>
+<status status="PASS" start="2025-08-06T16:48:00.403395" elapsed="4.595909"/>
 </kw>
 <kw name="Wait For Load State" owner="Browser">
-<msg time="2025-08-04T17:53:39.552614" level="INFO">Waiting page load to state to receive domcontentloaded in 30000.0</msg>
-<msg time="2025-08-04T17:53:39.557594" level="INFO">Load state domcontentloaded got in 30000</msg>
+<msg time="2025-08-06T16:48:05.000873" level="INFO">Waiting page load to state to receive domcontentloaded in 30000.0</msg>
+<msg time="2025-08-06T16:48:05.005444" level="INFO">Load state domcontentloaded got in 30000</msg>
 <arg>domcontentloaded</arg>
 <arg>timeout=30s</arg>
 <tag>PageContent</tag>
 <tag>Wait</tag>
 <doc>Waits that the page reaches the required load state.</doc>
-<status status="PASS" start="2025-08-04T17:53:39.551256" elapsed="0.006647"/>
+<status status="PASS" start="2025-08-06T16:48:04.999739" elapsed="0.005955"/>
 </kw>
 <kw name="Log To Console" owner="BuiltIn">
 <arg>🚀 Browser launched at ${TRAINING_APPLICATION_URL}!</arg>
 <arg>🚀</arg>
 <doc>Logs the given message to the console.</doc>
-<status status="PASS" start="2025-08-04T17:53:39.558298" elapsed="0.000739"/>
+<status status="PASS" start="2025-08-06T16:48:05.006014" elapsed="0.000517"/>
 </kw>
 <kw name="Get Page State" owner="config">
 <kw name="Get Url" owner="Browser">
-<msg time="2025-08-04T17:53:39.563603" level="INFO">${url} = http://training-frontend-angular.s3-website-eu-west-1.amazonaws.com/</msg>
+<msg time="2025-08-06T16:48:05.011325" level="INFO">${url} = http://training-frontend-angular.s3-website-eu-west-1.amazonaws.com/</msg>
 <var>${url}</var>
 <tag>Assertion</tag>
 <tag>Getter</tag>
 <tag>PageContent</tag>
 <doc>Returns the current URL.</doc>
-<status status="PASS" start="2025-08-04T17:53:39.560105" elapsed="0.003634"/>
+<status status="PASS" start="2025-08-06T16:48:05.007708" elapsed="0.003759"/>
 </kw>
 <kw name="Get Title" owner="Browser">
-<msg time="2025-08-04T17:53:39.571885" level="INFO">Title: 'Training Application'</msg>
-<msg time="2025-08-04T17:53:39.572148" level="INFO">${title} = Training Application</msg>
+<msg time="2025-08-06T16:48:05.019603" level="INFO">Title: 'Training Application'</msg>
+<msg time="2025-08-06T16:48:05.019885" level="INFO">${title} = Training Application</msg>
 <var>${title}</var>
 <tag>Assertion</tag>
 <tag>Getter</tag>
 <tag>PageContent</tag>
 <doc>Returns the title of the current page.</doc>
-<status status="PASS" start="2025-08-04T17:53:39.564016" elapsed="0.008233"/>
+<status status="PASS" start="2025-08-06T16:48:05.011755" elapsed="0.008239"/>
 </kw>
 <return>
 <value>${{{"url": "${url}", "title": "${title}"}}}</value>
-<status status="PASS" start="2025-08-04T17:53:39.572403" elapsed="0.000319"/>
+<status status="PASS" start="2025-08-06T16:48:05.020166" elapsed="0.000366"/>
 </return>
-<msg time="2025-08-04T17:53:39.573556" level="INFO">${page_state} = {'url': 'http://training-frontend-angular.s3-website-eu-west-1.amazonaws.com/', 'title': 'Training Application'}</msg>
+<msg time="2025-08-06T16:48:05.021676" level="INFO">${page_state} = {'url': 'http://training-frontend-angular.s3-website-eu-west-1.amazonaws.com/', 'title': 'Training Application'}</msg>
 <var>${page_state}</var>
-<status status="PASS" start="2025-08-04T17:53:39.559440" elapsed="0.014234"/>
+<status status="PASS" start="2025-08-06T16:48:05.007039" elapsed="0.014758"/>
 </kw>
 <kw name="Log To Console" owner="BuiltIn">
 <arg>🧪 Page state: ${page_state} 🧪</arg>
 <doc>Logs the given message to the console.</doc>
-<status status="PASS" start="2025-08-04T17:53:39.573912" elapsed="0.000571"/>
+<status status="PASS" start="2025-08-06T16:48:05.022067" elapsed="0.001067"/>
 </kw>
-<status status="PASS" start="2025-08-04T17:53:35.694114" elapsed="3.880552"/>
+<status status="PASS" start="2025-08-06T16:47:57.842708" elapsed="7.180873"/>
 </kw>
 <kw name="Training_Application login" owner="login.page">
 <kw name="Set Log Level" owner="BuiltIn">
 <arg>NONE</arg>
 <doc>Sets the log threshold to the specified level.</doc>
-<status status="PASS" start="2025-08-04T17:53:39.576872" elapsed="0.000452"/>
+<status status="PASS" start="2025-08-06T16:48:05.027928" elapsed="0.001181"/>
 </kw>
 <kw name="Wait For Load State" owner="Browser">
 <arg>networkidle</arg>
@@ -113,7 +121,7 @@
 <tag>PageContent</tag>
 <tag>Wait</tag>
 <doc>Waits that the page reaches the required load state.</doc>
-<status status="PASS" start="2025-08-04T17:53:39.577536" elapsed="0.607423"/>
+<status status="PASS" start="2025-08-06T16:48:05.029738" elapsed="0.771170"/>
 </kw>
 <kw name="Wait For Function" owner="Browser">
 <arg>document.readyState === 'complete'</arg>
@@ -121,7 +129,7 @@
 <tag>PageContent</tag>
 <tag>Wait</tag>
 <doc>Polls JavaScript expression or function in browser until it returns a (JavaScript) truthy value.</doc>
-<status status="PASS" start="2025-08-04T17:53:40.185360" elapsed="0.028767"/>
+<status status="PASS" start="2025-08-06T16:48:05.801296" elapsed="0.026424"/>
 </kw>
 <kw name="Wait For Elements State" owner="Browser">
 <arg>${LOGIN_CARD}</arg>
@@ -130,7 +138,7 @@
 <tag>PageContent</tag>
 <tag>Wait</tag>
 <doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
-<status status="PASS" start="2025-08-04T17:53:40.214468" elapsed="0.021748"/>
+<status status="PASS" start="2025-08-06T16:48:05.828046" elapsed="0.020189"/>
 </kw>
 <kw name="Fill Text" owner="Browser">
 <arg>${LOGIN_USERNAME_FIELD}</arg>
@@ -138,7 +146,7 @@
 <tag>PageContent</tag>
 <tag>Setter</tag>
 <doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
-<status status="PASS" start="2025-08-04T17:53:40.236575" elapsed="0.013699"/>
+<status status="PASS" start="2025-08-06T16:48:05.848559" elapsed="0.012949"/>
 </kw>
 <kw name="Fill Text" owner="Browser">
 <arg>${LOGIN_PASSWORD_FIELD}</arg>
@@ -146,208 +154,205 @@
 <tag>PageContent</tag>
 <tag>Setter</tag>
 <doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
-<status status="PASS" start="2025-08-04T17:53:40.250595" elapsed="0.010188"/>
+<status status="PASS" start="2025-08-06T16:48:05.861814" elapsed="0.010603"/>
 </kw>
 <kw name="Set Log Level" owner="BuiltIn">
 <arg>INFO</arg>
 <doc>Sets the log threshold to the specified level.</doc>
-<status status="PASS" start="2025-08-04T17:53:40.261132" elapsed="0.000751"/>
+<status status="PASS" start="2025-08-06T16:48:05.872871" elapsed="0.000730"/>
 </kw>
 <kw name="Click" owner="Browser">
-<msg time="2025-08-04T17:53:40.263344" level="INFO">Clicks the element 'css=#button-login'.</msg>
+<msg time="2025-08-06T16:48:05.874868" level="INFO">Clicks the element 'css=#button-login'.</msg>
 <arg>${LOGIN_CONFIRM_BUTTON}</arg>
 <tag>PageContent</tag>
 <tag>Setter</tag>
 <doc>Simulates mouse click on the element found by ``selector``.</doc>
-<status status="PASS" start="2025-08-04T17:53:40.262291" elapsed="0.126900"/>
+<status status="PASS" start="2025-08-06T16:48:05.874014" elapsed="0.141200"/>
 </kw>
 <doc>Perform login on the training site, [Argument]{username} {password}</doc>
-<status status="PASS" start="2025-08-04T17:53:39.575079" elapsed="0.814491"/>
+<status status="PASS" start="2025-08-06T16:48:05.024293" elapsed="0.991162"/>
 </kw>
 <kw name="Create Courses Test Data" owner="data_keywords">
 <kw name="Create List" owner="BuiltIn">
-<msg time="2025-08-04T17:53:40.391191" level="INFO">@{courses} = [ ]</msg>
+<msg time="2025-08-06T16:48:06.016723" level="INFO">@{courses} = [ ]</msg>
 <var>@{courses}</var>
 <doc>Returns a list containing given items.</doc>
-<status status="PASS" start="2025-08-04T17:53:40.390793" elapsed="0.000507"/>
+<status status="PASS" start="2025-08-06T16:48:06.016428" elapsed="0.000383"/>
 </kw>
 <for flavor="IN RANGE">
 <iter>
 <kw name="Create Faker Course" owner="CourseBuilder">
-<msg time="2025-08-04T17:53:40.445028" level="INFO">${course} = &lt;CourseBuilder.Course object at 0x10e5bd7c0&gt;</msg>
+<msg time="2025-08-06T16:48:06.078064" level="INFO">${course} = &lt;CourseBuilder.Course object at 0x103bed7c0&gt;</msg>
 <var>${course}</var>
-<status status="PASS" start="2025-08-04T17:53:40.392147" elapsed="0.053015"/>
+<status status="PASS" start="2025-08-06T16:48:06.017608" elapsed="0.060577"/>
 </kw>
 <kw name="Append To List" owner="Collections">
 <arg>${courses}</arg>
 <arg>${course}</arg>
 <doc>Adds ``values`` to the end of ``list``.</doc>
-<status status="PASS" start="2025-08-04T17:53:40.445401" elapsed="0.000354"/>
+<status status="PASS" start="2025-08-06T16:48:06.078406" elapsed="0.000605"/>
 </kw>
 <var name="${index}">0</var>
-<status status="PASS" start="2025-08-04T17:53:40.391860" elapsed="0.053989"/>
+<status status="PASS" start="2025-08-06T16:48:06.017356" elapsed="0.061784"/>
 </iter>
 <var>${index}</var>
 <value>${count}</value>
-<status status="PASS" start="2025-08-04T17:53:40.391446" elapsed="0.054521"/>
+<status status="PASS" start="2025-08-06T16:48:06.016954" elapsed="0.062291"/>
 </for>
 <kw name="Log Many" owner="BuiltIn">
-<msg time="2025-08-04T17:53:40.446467" level="INFO">[&lt;CourseBuilder.Course object at 0x10e5bd7c0&gt;]</msg>
+<msg time="2025-08-06T16:48:06.079687" level="INFO">[&lt;CourseBuilder.Course object at 0x103bed7c0&gt;]</msg>
 <arg>${courses}</arg>
 <doc>Logs the given messages as separate entries using the INFO level.</doc>
-<status status="PASS" start="2025-08-04T17:53:40.446197" elapsed="0.000412"/>
+<status status="PASS" start="2025-08-06T16:48:06.079447" elapsed="0.000338"/>
 </kw>
 <return>
 <value>${courses}</value>
-<status status="PASS" start="2025-08-04T17:53:40.446735" elapsed="0.000327"/>
+<status status="PASS" start="2025-08-06T16:48:06.079872" elapsed="0.000227"/>
 </return>
-<msg time="2025-08-04T17:53:40.447299" level="INFO">${courses} = [&lt;CourseBuilder.Course object at 0x10e5bd7c0&gt;]</msg>
+<msg time="2025-08-06T16:48:06.080344" level="INFO">${courses} = [&lt;CourseBuilder.Course object at 0x103bed7c0&gt;]</msg>
 <var>${courses}</var>
-<arg>1</arg>
-<arg>faker</arg>
-<doc>DEFAULT IS 1 and faker. ---&gt; Creates multiple courses, arguments are (amount,type) type "faker" or "automated"</doc>
-<status status="PASS" start="2025-08-04T17:53:40.389930" elapsed="0.057460"/>
+<status status="PASS" start="2025-08-06T16:48:06.015839" elapsed="0.064600"/>
 </kw>
 <for flavor="IN">
 <iter>
 <kw name="Click Create Course Button" owner="navbar.page">
 <kw name="Wait For Navbar to load" owner="navbar.page">
 <kw name="Wait For Load State" owner="Browser">
-<msg time="2025-08-04T17:53:40.449980" level="INFO">Waiting page load to state to receive networkidle in 30000.0</msg>
-<msg time="2025-08-04T17:53:40.452812" level="INFO">Load state networkidle got in 30000</msg>
+<msg time="2025-08-06T16:48:06.083036" level="INFO">Waiting page load to state to receive networkidle in 30000.0</msg>
+<msg time="2025-08-06T16:48:06.086441" level="INFO">Load state networkidle got in 30000</msg>
 <arg>networkidle</arg>
 <arg>timeout=30s</arg>
 <tag>PageContent</tag>
 <tag>Wait</tag>
 <doc>Waits that the page reaches the required load state.</doc>
-<status status="PASS" start="2025-08-04T17:53:40.449211" elapsed="0.003805"/>
+<status status="PASS" start="2025-08-06T16:48:06.082371" elapsed="0.004292"/>
 </kw>
 <kw name="Wait For Function" owner="Browser">
-<msg time="2025-08-04T17:53:40.457615" level="INFO">Wait For Function completed successfully.</msg>
+<msg time="2025-08-06T16:48:06.091522" level="INFO">Wait For Function completed successfully.</msg>
 <arg>document.readyState === 'complete'</arg>
 <arg>timeout=20s</arg>
 <tag>PageContent</tag>
 <tag>Wait</tag>
 <doc>Polls JavaScript expression or function in browser until it returns a (JavaScript) truthy value.</doc>
-<status status="PASS" start="2025-08-04T17:53:40.453248" elapsed="0.004570"/>
+<status status="PASS" start="2025-08-06T16:48:06.086898" elapsed="0.004846"/>
 </kw>
 <kw name="Wait For Elements State" owner="Browser">
-<msg time="2025-08-04T17:53:40.463224" level="INFO">Waited for Element with selector css=#navBar at state visible</msg>
+<msg time="2025-08-06T16:48:06.097631" level="INFO">Waited for Element with selector css=#navBar at state visible</msg>
 <arg>${NAVBAR}</arg>
 <arg>visible</arg>
 <arg>timeout=20s</arg>
 <tag>PageContent</tag>
 <tag>Wait</tag>
 <doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
-<status status="PASS" start="2025-08-04T17:53:40.458064" elapsed="0.005391"/>
+<status status="PASS" start="2025-08-06T16:48:06.091990" elapsed="0.005877"/>
 </kw>
-<status status="PASS" start="2025-08-04T17:53:40.448771" elapsed="0.014841"/>
+<status status="PASS" start="2025-08-06T16:48:06.081837" elapsed="0.016170"/>
 </kw>
 <kw name="Wait For Elements State" owner="Browser">
-<msg time="2025-08-04T17:53:40.468906" level="INFO">Waited for Element with selector css=#create-course-button at state visible</msg>
+<msg time="2025-08-06T16:48:06.103101" level="INFO">Waited for Element with selector css=#create-course-button at state visible</msg>
 <arg>${CREATE_COURSE_BUTTON}</arg>
 <arg>visible</arg>
 <arg>timeout=10s</arg>
 <tag>PageContent</tag>
 <tag>Wait</tag>
 <doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
-<status status="PASS" start="2025-08-04T17:53:40.463831" elapsed="0.005338"/>
+<status status="PASS" start="2025-08-06T16:48:06.098203" elapsed="0.005132"/>
 </kw>
 <kw name="Click" owner="Browser">
-<msg time="2025-08-04T17:53:40.470175" level="INFO">Clicks the element 'css=#create-course-button'.</msg>
+<msg time="2025-08-06T16:48:06.104150" level="INFO">Clicks the element 'css=#create-course-button'.</msg>
 <arg>${CREATE_COURSE_BUTTON}</arg>
 <tag>PageContent</tag>
 <tag>Setter</tag>
 <doc>Simulates mouse click on the element found by ``selector``.</doc>
-<status status="PASS" start="2025-08-04T17:53:40.469441" elapsed="0.168830"/>
+<status status="PASS" start="2025-08-06T16:48:06.103565" elapsed="0.107899"/>
 </kw>
 <kw name="Wait For Load State" owner="Browser">
-<msg time="2025-08-04T17:53:40.639284" level="INFO">Waiting page load to state to receive networkidle in 30000.0</msg>
-<msg time="2025-08-04T17:53:40.641344" level="INFO">Load state networkidle got in 30000</msg>
+<msg time="2025-08-06T16:48:06.212637" level="INFO">Waiting page load to state to receive networkidle in 30000.0</msg>
+<msg time="2025-08-06T16:48:06.214726" level="INFO">Load state networkidle got in 30000</msg>
 <arg>networkidle</arg>
 <arg>timeout=30s</arg>
 <tag>PageContent</tag>
 <tag>Wait</tag>
 <doc>Waits that the page reaches the required load state.</doc>
-<status status="PASS" start="2025-08-04T17:53:40.638541" elapsed="0.002989"/>
+<status status="PASS" start="2025-08-06T16:48:06.211812" elapsed="0.003135"/>
 </kw>
 <kw name="Wait For Function" owner="Browser">
-<msg time="2025-08-04T17:53:40.645639" level="INFO">Wait For Function completed successfully.</msg>
+<msg time="2025-08-06T16:48:06.258535" level="INFO">Wait For Function completed successfully.</msg>
 <arg>document.readyState === 'complete'</arg>
 <arg>timeout=20s</arg>
 <tag>PageContent</tag>
 <tag>Wait</tag>
 <doc>Polls JavaScript expression or function in browser until it returns a (JavaScript) truthy value.</doc>
-<status status="PASS" start="2025-08-04T17:53:40.641754" elapsed="0.004054"/>
+<status status="PASS" start="2025-08-06T16:48:06.215221" elapsed="0.043538"/>
 </kw>
 <kw name="Log To Console" owner="BuiltIn">
 <arg>Create Course button clicked</arg>
 <doc>Logs the given message to the console.</doc>
-<status status="PASS" start="2025-08-04T17:53:40.646050" elapsed="0.000511"/>
+<status status="PASS" start="2025-08-06T16:48:06.258996" elapsed="0.000309"/>
 </kw>
 <doc>Click the Create Course button on the overview page</doc>
-<status status="PASS" start="2025-08-04T17:53:40.448134" elapsed="0.198569"/>
+<status status="PASS" start="2025-08-06T16:48:06.081258" elapsed="0.178176"/>
 </kw>
 <kw name="Fill And Add Course on Create Course Page" owner="create-course.page">
 <kw name="Fill Create Course Form" owner="create-course.page">
 <kw name="Wait For Create Course Page To Load" owner="create-course.page">
 <kw name="Wait For Load State" owner="Browser">
-<msg time="2025-08-04T17:53:40.648948" level="INFO">Waiting page load to state to receive networkidle in 20000.0</msg>
-<msg time="2025-08-04T17:53:40.651240" level="INFO">Load state networkidle got in 20000</msg>
+<msg time="2025-08-06T16:48:06.261383" level="INFO">Waiting page load to state to receive networkidle in 20000.0</msg>
+<msg time="2025-08-06T16:48:06.263636" level="INFO">Load state networkidle got in 20000</msg>
 <arg>networkidle</arg>
 <arg>timeout=20s</arg>
 <tag>PageContent</tag>
 <tag>Wait</tag>
 <doc>Waits that the page reaches the required load state.</doc>
-<status status="PASS" start="2025-08-04T17:53:40.648338" elapsed="0.003086"/>
+<status status="PASS" start="2025-08-06T16:48:06.260851" elapsed="0.002962"/>
 </kw>
 <kw name="Wait For Function" owner="Browser">
-<msg time="2025-08-04T17:53:40.656003" level="INFO">Wait For Function completed successfully.</msg>
+<msg time="2025-08-06T16:48:06.268183" level="INFO">Wait For Function completed successfully.</msg>
 <arg>document.readyState === 'complete'</arg>
 <arg>timeout=15s</arg>
 <tag>PageContent</tag>
 <tag>Wait</tag>
 <doc>Polls JavaScript expression or function in browser until it returns a (JavaScript) truthy value.</doc>
-<status status="PASS" start="2025-08-04T17:53:40.651652" elapsed="0.004546"/>
+<status status="PASS" start="2025-08-06T16:48:06.264054" elapsed="0.004323"/>
 </kw>
 <kw name="Wait For Elements State" owner="Browser">
-<msg time="2025-08-04T17:53:40.661666" level="INFO">Waited for Element with selector css=#create-course-form-card at state visible</msg>
+<msg time="2025-08-06T16:48:06.273681" level="INFO">Waited for Element with selector css=#create-course-form-card at state visible</msg>
 <arg>${CREATE_COURSE_FORM_CARD}</arg>
 <arg>visible</arg>
 <arg>timeout=15s</arg>
 <tag>PageContent</tag>
 <tag>Wait</tag>
 <doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
-<status status="PASS" start="2025-08-04T17:53:40.656454" elapsed="0.005452"/>
+<status status="PASS" start="2025-08-06T16:48:06.268643" elapsed="0.005275"/>
 </kw>
 <doc>Wait for the create course page to fully load</doc>
-<status status="PASS" start="2025-08-04T17:53:40.647943" elapsed="0.014123"/>
+<status status="PASS" start="2025-08-06T16:48:06.260517" elapsed="0.013556"/>
 </kw>
 <kw name="Fill Text" owner="Browser">
-<msg time="2025-08-04T17:53:40.663572" level="INFO">Fills the text 'Jesse Hill' in the given field.</msg>
+<msg time="2025-08-06T16:48:06.275542" level="INFO">Fills the text 'Kendra Bell' in the given field.</msg>
 <arg>${INPUT_COURSE_NAME}</arg>
 <arg>${course.course_name}</arg>
 <tag>PageContent</tag>
 <tag>Setter</tag>
 <doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
-<status status="PASS" start="2025-08-04T17:53:40.662296" elapsed="0.008425"/>
+<status status="PASS" start="2025-08-06T16:48:06.274301" elapsed="0.008496"/>
 </kw>
 <kw name="Fill Text" owner="Browser">
-<msg time="2025-08-04T17:53:40.673112" level="INFO">Fills the text 'Sign law wife health.' in the given field.</msg>
+<msg time="2025-08-06T16:48:06.284598" level="INFO">Fills the text 'Do note guy fight along if.' in the given field.</msg>
 <arg>${TEXTAREA_DESCRIPTION}</arg>
 <arg>${course.course_description}</arg>
 <tag>PageContent</tag>
 <tag>Setter</tag>
 <doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
-<status status="PASS" start="2025-08-04T17:53:40.671688" elapsed="0.011009"/>
+<status status="PASS" start="2025-08-06T16:48:06.283241" elapsed="0.009410"/>
 </kw>
 <kw name="Click" owner="Browser">
-<msg time="2025-08-04T17:53:40.686686" level="INFO">Clicks the element 'css=input[name="input-type"][value="Workshop"]'.</msg>
+<msg time="2025-08-06T16:48:06.295978" level="INFO">Clicks the element 'css=input[name="input-type"][value="Theory"]'.</msg>
 <arg>${RADIO_COURSE_TYPE.replace("{value}", "${course.course_type}")}</arg>
 <tag>PageContent</tag>
 <tag>Setter</tag>
 <doc>Simulates mouse click on the element found by ``selector``.</doc>
-<status status="PASS" start="2025-08-04T17:53:40.683214" elapsed="0.096711"/>
+<status status="PASS" start="2025-08-06T16:48:06.292993" elapsed="0.036374"/>
 </kw>
 <kw name="Upload File By Selector" owner="Browser">
 <arg>${IMAGE_UPLOAD}</arg>
@@ -355,163 +360,163 @@
 <tag>PageContent</tag>
 <tag>Setter</tag>
 <doc>Uploads file from ``path`` to file input element matched by selector.</doc>
-<status status="PASS" start="2025-08-04T17:53:40.780266" elapsed="0.018267"/>
+<status status="PASS" start="2025-08-06T16:48:06.329702" elapsed="0.021534"/>
 </kw>
 <kw name="Select Options By" owner="Browser">
-<msg time="2025-08-04T17:53:40.800473" level="INFO">Selects the option(s) Gent by attribute SelectAttribute.value from element css=#select-location.</msg>
+<msg time="2025-08-06T16:48:06.353458" level="INFO">Selects the option(s) Antwerpen by attribute SelectAttribute.value from element css=#select-location.</msg>
 <arg>${SELECT_LOCATION}</arg>
 <arg>value</arg>
 <arg>${course.course_location}</arg>
 <tag>PageContent</tag>
 <tag>Setter</tag>
 <doc>Selects options from select element found by ``selector``.</doc>
-<status status="PASS" start="2025-08-04T17:53:40.798967" elapsed="0.020446"/>
+<status status="PASS" start="2025-08-06T16:48:06.351606" elapsed="0.023213"/>
 </kw>
 <kw name="Fill Text" owner="Browser">
-<msg time="2025-08-04T17:53:40.821426" level="INFO">Fills the text '2031-02-19' in the given field.</msg>
+<msg time="2025-08-06T16:48:06.377079" level="INFO">Fills the text '2031-02-21' in the given field.</msg>
 <arg>${INPUT_DATE}</arg>
 <arg>${course.course_date}</arg>
 <tag>PageContent</tag>
 <tag>Setter</tag>
 <doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
-<status status="PASS" start="2025-08-04T17:53:40.819773" elapsed="0.009406"/>
+<status status="PASS" start="2025-08-06T16:48:06.375250" elapsed="0.011239"/>
 </kw>
 <kw name="Fill Text" owner="Browser">
-<msg time="2025-08-04T17:53:40.831489" level="INFO">Fills the text '10:00' in the given field.</msg>
+<msg time="2025-08-06T16:48:06.388479" level="INFO">Fills the text '10:00' in the given field.</msg>
 <arg>${INPUT_TIME_START}</arg>
 <arg>${course.course_start}</arg>
 <tag>PageContent</tag>
 <tag>Setter</tag>
 <doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
-<status status="PASS" start="2025-08-04T17:53:40.829640" elapsed="0.015354"/>
+<status status="PASS" start="2025-08-06T16:48:06.387019" elapsed="0.009733"/>
 </kw>
 <kw name="Fill Text" owner="Browser">
-<msg time="2025-08-04T17:53:40.846918" level="INFO">Fills the text '18:00' in the given field.</msg>
+<msg time="2025-08-06T16:48:06.398547" level="INFO">Fills the text '18:00' in the given field.</msg>
 <arg>${INPUT_TIME_END}</arg>
 <arg>${course.course_end}</arg>
 <tag>PageContent</tag>
 <tag>Setter</tag>
 <doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
-<status status="PASS" start="2025-08-04T17:53:40.845341" elapsed="0.009249"/>
+<status status="PASS" start="2025-08-06T16:48:06.397091" elapsed="0.008736"/>
 </kw>
 <kw name="Fill Text" owner="Browser">
-<msg time="2025-08-04T17:53:40.856421" level="INFO">Fills the text 'Jeremy Adkins' in the given field.</msg>
+<msg time="2025-08-06T16:48:06.407549" level="INFO">Fills the text 'Shawn Gross' in the given field.</msg>
 <arg>${INPUT_TEACHER}</arg>
 <arg>${course.course_given_by}</arg>
 <tag>PageContent</tag>
 <tag>Setter</tag>
 <doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
-<status status="PASS" start="2025-08-04T17:53:40.854975" elapsed="0.009761"/>
+<status status="PASS" start="2025-08-06T16:48:06.406150" elapsed="0.009150"/>
 </kw>
 <kw name="Fill Text" owner="Browser">
-<msg time="2025-08-04T17:53:40.866456" level="INFO">Fills the text 'brittany25@example.org' in the given field.</msg>
+<msg time="2025-08-06T16:48:06.417027" level="INFO">Fills the text 'williammorgan@example.net' in the given field.</msg>
 <arg>${INPUT_CONTACT_EMAIL}</arg>
 <arg>${course.course_email}</arg>
 <tag>PageContent</tag>
 <tag>Setter</tag>
 <doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
-<status status="PASS" start="2025-08-04T17:53:40.865074" elapsed="0.009604"/>
+<status status="PASS" start="2025-08-06T16:48:06.415643" elapsed="0.010234"/>
 </kw>
 <arg>${course}</arg>
 <doc>Fill the create course form with data from a Course object</doc>
-<status status="PASS" start="2025-08-04T17:53:40.647477" elapsed="0.227419"/>
+<status status="PASS" start="2025-08-06T16:48:06.260127" elapsed="0.165975"/>
 </kw>
 <kw name="Click Add Course Button" owner="create-course.page">
 <kw name="Click" owner="Browser">
-<msg time="2025-08-04T17:53:40.876578" level="INFO">Clicks the element 'css=#button-add-course'.</msg>
+<msg time="2025-08-06T16:48:06.427622" level="INFO">Clicks the element 'css=#button-add-course'.</msg>
 <arg>${BUTTON_ADD_COURSE}</arg>
 <tag>PageContent</tag>
 <tag>Setter</tag>
 <doc>Simulates mouse click on the element found by ``selector``.</doc>
-<status status="PASS" start="2025-08-04T17:53:40.875742" elapsed="0.193257"/>
+<status status="PASS" start="2025-08-06T16:48:06.426924" elapsed="0.196585"/>
 </kw>
-<status status="PASS" start="2025-08-04T17:53:40.875174" elapsed="0.194004"/>
+<status status="PASS" start="2025-08-06T16:48:06.426376" elapsed="0.197301"/>
 </kw>
 <return>
 <value>${course}</value>
-<status status="PASS" start="2025-08-04T17:53:41.069282" elapsed="0.000209"/>
+<status status="PASS" start="2025-08-06T16:48:06.623768" elapsed="0.000197"/>
 </return>
 <arg>${course}</arg>
 <doc>Takes a course object an fills the the form and clicks the add course button.</doc>
-<status status="PASS" start="2025-08-04T17:53:40.646958" elapsed="0.422712"/>
+<status status="PASS" start="2025-08-06T16:48:06.259671" elapsed="0.364463"/>
 </kw>
 <kw name="Verify Aprove Course On Summary Page" owner="summary.page">
 <kw name="Verify Course Details On Summary Page" owner="summary.page">
 <kw name="Wait For Summary Page To Load" owner="summary.page">
 <kw name="Wait For Load State" owner="Browser">
-<msg time="2025-08-04T17:53:41.072573" level="INFO">Waiting page load to state to receive networkidle in 30000.0</msg>
-<msg time="2025-08-04T17:53:41.075172" level="INFO">Load state networkidle got in 30000</msg>
+<msg time="2025-08-06T16:48:06.626312" level="INFO">Waiting page load to state to receive networkidle in 30000.0</msg>
+<msg time="2025-08-06T16:48:06.628353" level="INFO">Load state networkidle got in 30000</msg>
 <arg>networkidle</arg>
 <arg>timeout=30s</arg>
 <tag>PageContent</tag>
 <tag>Wait</tag>
 <doc>Waits that the page reaches the required load state.</doc>
-<status status="PASS" start="2025-08-04T17:53:41.071807" elapsed="0.003614"/>
+<status status="PASS" start="2025-08-06T16:48:06.625709" elapsed="0.002825"/>
 </kw>
 <kw name="Wait For Function" owner="Browser">
-<msg time="2025-08-04T17:53:41.080627" level="INFO">Wait For Function completed successfully.</msg>
+<msg time="2025-08-06T16:48:06.632666" level="INFO">Wait For Function completed successfully.</msg>
 <arg>document.readyState === 'complete'</arg>
 <arg>timeout=20s</arg>
 <tag>PageContent</tag>
 <tag>Wait</tag>
 <doc>Polls JavaScript expression or function in browser until it returns a (JavaScript) truthy value.</doc>
-<status status="PASS" start="2025-08-04T17:53:41.075707" elapsed="0.005151"/>
+<status status="PASS" start="2025-08-06T16:48:06.628756" elapsed="0.004099"/>
 </kw>
 <kw name="Wait For Elements State" owner="Browser">
-<msg time="2025-08-04T17:53:41.086519" level="INFO">Waited for Element with selector css=.course-data at state visible</msg>
+<msg time="2025-08-06T16:48:06.637341" level="INFO">Waited for Element with selector css=.course-data at state visible</msg>
 <arg>${COURSE_DATA_CONTAINER}</arg>
 <arg>visible</arg>
 <arg>timeout=20s</arg>
 <tag>PageContent</tag>
 <tag>Wait</tag>
 <doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
-<status status="PASS" start="2025-08-04T17:53:41.081132" elapsed="0.005652"/>
+<status status="PASS" start="2025-08-06T16:48:06.633098" elapsed="0.004464"/>
 </kw>
 <kw name="Wait For Elements State" owner="Browser">
-<msg time="2025-08-04T17:53:41.093027" level="INFO">Waited for Element with selector css=.left-column at state visible</msg>
+<msg time="2025-08-06T16:48:06.641888" level="INFO">Waited for Element with selector css=.left-column at state visible</msg>
 <arg>${LEFT_COLUMN}</arg>
 <arg>visible</arg>
 <arg>timeout=20s</arg>
 <tag>PageContent</tag>
 <tag>Wait</tag>
 <doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
-<status status="PASS" start="2025-08-04T17:53:41.087068" elapsed="0.006224"/>
+<status status="PASS" start="2025-08-06T16:48:06.637811" elapsed="0.004309"/>
 </kw>
 <kw name="Log To Console" owner="BuiltIn">
 <arg>Summary page loaded</arg>
 <doc>Logs the given message to the console.</doc>
-<status status="PASS" start="2025-08-04T17:53:41.093580" elapsed="0.000493"/>
+<status status="PASS" start="2025-08-06T16:48:06.642376" elapsed="0.000433"/>
 </kw>
 <doc>Wait for the course summary page to fully load</doc>
-<status status="PASS" start="2025-08-04T17:53:41.071266" elapsed="0.022974"/>
+<status status="PASS" start="2025-08-06T16:48:06.625325" elapsed="0.017629"/>
 </kw>
 <kw name="Set Variable" owner="BuiltIn">
-<msg time="2025-08-04T17:53:41.096183" level="INFO">${expected_time} = 10:00 - 18:00</msg>
+<msg time="2025-08-06T16:48:06.644667" level="INFO">${expected_time} = 10:00 - 18:00</msg>
 <var>${expected_time}</var>
 <arg>${course.course_start} - ${course.course_end}</arg>
 <doc>Returns the given values which can then be assigned to a variables.</doc>
-<status status="PASS" start="2025-08-04T17:53:41.094496" elapsed="0.001795"/>
+<status status="PASS" start="2025-08-06T16:48:06.643164" elapsed="0.001603"/>
 </kw>
 <kw name="Convert Date" owner="DateTime">
-<msg time="2025-08-04T17:53:41.097563" level="INFO">${expected_date} = 19-02-2031</msg>
+<msg time="2025-08-06T16:48:06.645946" level="INFO">${expected_date} = 21-02-2031</msg>
 <var>${expected_date}</var>
 <arg>${course.course_date}</arg>
 <arg>result_format=%d-%m-%Y</arg>
 <doc>Converts between supported `date formats`.</doc>
-<status status="PASS" start="2025-08-04T17:53:41.096507" elapsed="0.001154"/>
+<status status="PASS" start="2025-08-06T16:48:06.644978" elapsed="0.001062"/>
 </kw>
 <kw name="Wait For Elements State" owner="Browser">
-<msg time="2025-08-04T17:53:41.102716" level="INFO">Waited for Element with selector css=#course-name at state visible</msg>
+<msg time="2025-08-06T16:48:06.650586" level="INFO">Waited for Element with selector css=#course-name at state visible</msg>
 <arg>${COURSE_NAME}</arg>
 <arg>visible</arg>
 <arg>timeout=10s</arg>
 <tag>PageContent</tag>
 <tag>Wait</tag>
 <doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
-<status status="PASS" start="2025-08-04T17:53:41.097877" elapsed="0.005079"/>
+<status status="PASS" start="2025-08-06T16:48:06.646241" elapsed="0.004556"/>
 </kw>
 <kw name="Get Text" owner="Browser">
-<msg time="2025-08-04T17:53:41.115271" level="INFO">Text: 'Jesse Hill'</msg>
+<msg time="2025-08-06T16:48:06.662010" level="INFO">Text: 'Kendra Bell'</msg>
 <arg>${COURSE_NAME}</arg>
 <arg>==</arg>
 <arg>${course.course_name}</arg>
@@ -519,10 +524,10 @@
 <tag>Getter</tag>
 <tag>PageContent</tag>
 <doc>Returns text attribute of the element found by ``selector``.</doc>
-<status status="PASS" start="2025-08-04T17:53:41.103324" elapsed="0.012169"/>
+<status status="PASS" start="2025-08-06T16:48:06.651124" elapsed="0.011098"/>
 </kw>
 <kw name="Get Text" owner="Browser">
-<msg time="2025-08-04T17:53:41.127053" level="INFO">Text: 'Sign law wife health.'</msg>
+<msg time="2025-08-06T16:48:06.672796" level="INFO">Text: 'Do note guy fight along if.'</msg>
 <arg>${COURSE_DESCRIPTION}</arg>
 <arg>==</arg>
 <arg>${course.course_description}</arg>
@@ -530,10 +535,10 @@
 <tag>Getter</tag>
 <tag>PageContent</tag>
 <doc>Returns text attribute of the element found by ``selector``.</doc>
-<status status="PASS" start="2025-08-04T17:53:41.115771" elapsed="0.011501"/>
+<status status="PASS" start="2025-08-06T16:48:06.662482" elapsed="0.010546"/>
 </kw>
 <kw name="Get Text" owner="Browser">
-<msg time="2025-08-04T17:53:41.138890" level="INFO">Text: 'Gent'</msg>
+<msg time="2025-08-06T16:48:06.683151" level="INFO">Text: 'Antwerpen'</msg>
 <arg>${COURSE_LOCATION}</arg>
 <arg>==</arg>
 <arg>${course.course_location}</arg>
@@ -541,10 +546,10 @@
 <tag>Getter</tag>
 <tag>PageContent</tag>
 <doc>Returns text attribute of the element found by ``selector``.</doc>
-<status status="PASS" start="2025-08-04T17:53:41.127557" elapsed="0.011555"/>
+<status status="PASS" start="2025-08-06T16:48:06.673308" elapsed="0.010063"/>
 </kw>
 <kw name="Get Text" owner="Browser">
-<msg time="2025-08-04T17:53:41.150794" level="INFO">Text: 'Jeremy Adkins'</msg>
+<msg time="2025-08-06T16:48:06.693502" level="INFO">Text: 'Shawn Gross'</msg>
 <arg>${COURSE_TEACHER}</arg>
 <arg>==</arg>
 <arg>${course.course_given_by}</arg>
@@ -552,10 +557,10 @@
 <tag>Getter</tag>
 <tag>PageContent</tag>
 <doc>Returns text attribute of the element found by ``selector``.</doc>
-<status status="PASS" start="2025-08-04T17:53:41.139396" elapsed="0.011621"/>
+<status status="PASS" start="2025-08-06T16:48:06.683642" elapsed="0.010076"/>
 </kw>
 <kw name="Get Text" owner="Browser">
-<msg time="2025-08-04T17:53:41.161448" level="INFO">Text: '19-02-2031'</msg>
+<msg time="2025-08-06T16:48:06.702517" level="INFO">Text: '21-02-2031'</msg>
 <arg>${COURSE_DATE}</arg>
 <arg>==</arg>
 <arg>${expected_date}</arg>
@@ -563,10 +568,10 @@
 <tag>Getter</tag>
 <tag>PageContent</tag>
 <doc>Returns text attribute of the element found by ``selector``.</doc>
-<status status="PASS" start="2025-08-04T17:53:41.151313" elapsed="0.010351"/>
+<status status="PASS" start="2025-08-06T16:48:06.693986" elapsed="0.008743"/>
 </kw>
 <kw name="Get Text" owner="Browser">
-<msg time="2025-08-04T17:53:41.171982" level="INFO">Text: '10:00 - 18:00'</msg>
+<msg time="2025-08-06T16:48:06.712009" level="INFO">Text: '10:00 - 18:00'</msg>
 <arg>${COURSE_TIME}</arg>
 <arg>==</arg>
 <arg>${expected_time}</arg>
@@ -574,10 +579,10 @@
 <tag>Getter</tag>
 <tag>PageContent</tag>
 <doc>Returns text attribute of the element found by ``selector``.</doc>
-<status status="PASS" start="2025-08-04T17:53:41.161955" elapsed="0.010238"/>
+<status status="PASS" start="2025-08-06T16:48:06.702994" elapsed="0.009215"/>
 </kw>
 <kw name="Get Text" owner="Browser">
-<msg time="2025-08-04T17:53:41.183320" level="INFO">Text: 'Workshop'</msg>
+<msg time="2025-08-06T16:48:06.721568" level="INFO">Text: 'Theory'</msg>
 <arg>${COURSE_TYPE}</arg>
 <arg>==</arg>
 <arg>${course.course_type}</arg>
@@ -585,10 +590,10 @@
 <tag>Getter</tag>
 <tag>PageContent</tag>
 <doc>Returns text attribute of the element found by ``selector``.</doc>
-<status status="PASS" start="2025-08-04T17:53:41.172466" elapsed="0.011073"/>
+<status status="PASS" start="2025-08-06T16:48:06.712462" elapsed="0.009311"/>
 </kw>
 <kw name="Get Text" owner="Browser">
-<msg time="2025-08-04T17:53:41.193526" level="INFO">Text: 'brittany25@example.org'</msg>
+<msg time="2025-08-06T16:48:06.730978" level="INFO">Text: 'williammorgan@example.net'</msg>
 <arg>${COURSE_EMAIL}</arg>
 <arg>==</arg>
 <arg>${course.course_email}</arg>
@@ -596,184 +601,184 @@
 <tag>Getter</tag>
 <tag>PageContent</tag>
 <doc>Returns text attribute of the element found by ``selector``.</doc>
-<status status="PASS" start="2025-08-04T17:53:41.183833" elapsed="0.009905"/>
+<status status="PASS" start="2025-08-06T16:48:06.722033" elapsed="0.009151"/>
 </kw>
 <kw name="Log To Console" owner="BuiltIn">
 <arg>Course details verified</arg>
 <doc>Logs the given message to the console.</doc>
-<status status="PASS" start="2025-08-04T17:53:41.194007" elapsed="0.000464"/>
+<status status="PASS" start="2025-08-06T16:48:06.731443" elapsed="0.000452"/>
 </kw>
 <arg>${course}</arg>
 <doc>Verify the course details displayed on the summary page</doc>
-<status status="PASS" start="2025-08-04T17:53:41.070654" elapsed="0.123973"/>
+<status status="PASS" start="2025-08-06T16:48:06.624844" elapsed="0.107203"/>
 </kw>
 <kw name="Click Approve Button" owner="summary.page">
 <kw name="Wait For Summary Page To Load" owner="summary.page">
 <kw name="Wait For Load State" owner="Browser">
-<msg time="2025-08-04T17:53:41.196550" level="INFO">Waiting page load to state to receive networkidle in 30000.0</msg>
-<msg time="2025-08-04T17:53:41.198718" level="INFO">Load state networkidle got in 30000</msg>
+<msg time="2025-08-06T16:48:06.733806" level="INFO">Waiting page load to state to receive networkidle in 30000.0</msg>
+<msg time="2025-08-06T16:48:06.735819" level="INFO">Load state networkidle got in 30000</msg>
 <arg>networkidle</arg>
 <arg>timeout=30s</arg>
 <tag>PageContent</tag>
 <tag>Wait</tag>
 <doc>Waits that the page reaches the required load state.</doc>
-<status status="PASS" start="2025-08-04T17:53:41.195854" elapsed="0.003047"/>
+<status status="PASS" start="2025-08-06T16:48:06.733174" elapsed="0.002820"/>
 </kw>
 <kw name="Wait For Function" owner="Browser">
-<msg time="2025-08-04T17:53:41.203098" level="INFO">Wait For Function completed successfully.</msg>
+<msg time="2025-08-06T16:48:06.739830" level="INFO">Wait For Function completed successfully.</msg>
 <arg>document.readyState === 'complete'</arg>
 <arg>timeout=20s</arg>
 <tag>PageContent</tag>
 <tag>Wait</tag>
 <doc>Polls JavaScript expression or function in browser until it returns a (JavaScript) truthy value.</doc>
-<status status="PASS" start="2025-08-04T17:53:41.199130" elapsed="0.004161"/>
+<status status="PASS" start="2025-08-06T16:48:06.736210" elapsed="0.003797"/>
 </kw>
 <kw name="Wait For Elements State" owner="Browser">
-<msg time="2025-08-04T17:53:41.207679" level="INFO">Waited for Element with selector css=.course-data at state visible</msg>
+<msg time="2025-08-06T16:48:06.744140" level="INFO">Waited for Element with selector css=.course-data at state visible</msg>
 <arg>${COURSE_DATA_CONTAINER}</arg>
 <arg>visible</arg>
 <arg>timeout=20s</arg>
 <tag>PageContent</tag>
 <tag>Wait</tag>
 <doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
-<status status="PASS" start="2025-08-04T17:53:41.203541" elapsed="0.004343"/>
+<status status="PASS" start="2025-08-06T16:48:06.740239" elapsed="0.004101"/>
 </kw>
 <kw name="Wait For Elements State" owner="Browser">
-<msg time="2025-08-04T17:53:41.212165" level="INFO">Waited for Element with selector css=.left-column at state visible</msg>
+<msg time="2025-08-06T16:48:06.748334" level="INFO">Waited for Element with selector css=.left-column at state visible</msg>
 <arg>${LEFT_COLUMN}</arg>
 <arg>visible</arg>
 <arg>timeout=20s</arg>
 <tag>PageContent</tag>
 <tag>Wait</tag>
 <doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
-<status status="PASS" start="2025-08-04T17:53:41.208136" elapsed="0.004233"/>
+<status status="PASS" start="2025-08-06T16:48:06.744580" elapsed="0.003949"/>
 </kw>
 <kw name="Log To Console" owner="BuiltIn">
 <arg>Summary page loaded</arg>
 <doc>Logs the given message to the console.</doc>
-<status status="PASS" start="2025-08-04T17:53:41.212618" elapsed="0.000433"/>
+<status status="PASS" start="2025-08-06T16:48:06.748766" elapsed="0.000392"/>
 </kw>
 <doc>Wait for the course summary page to fully load</doc>
-<status status="PASS" start="2025-08-04T17:53:41.195413" elapsed="0.017788"/>
+<status status="PASS" start="2025-08-06T16:48:06.732769" elapsed="0.016532"/>
 </kw>
 <kw name="Wait For Elements State" owner="Browser">
-<msg time="2025-08-04T17:53:41.217691" level="INFO">Waited for Element with selector css=#button-approve at state visible</msg>
+<msg time="2025-08-06T16:48:06.753404" level="INFO">Waited for Element with selector css=#button-approve at state visible</msg>
 <arg>${APPROVE_BUTTON}</arg>
 <arg>visible</arg>
 <arg>timeout=10s</arg>
 <tag>PageContent</tag>
 <tag>Wait</tag>
 <doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
-<status status="PASS" start="2025-08-04T17:53:41.213411" elapsed="0.004509"/>
+<status status="PASS" start="2025-08-06T16:48:06.749499" elapsed="0.004128"/>
 </kw>
 <kw name="Click" owner="Browser">
-<msg time="2025-08-04T17:53:41.218824" level="INFO">Clicks the element 'css=#button-approve'.</msg>
+<msg time="2025-08-06T16:48:06.754556" level="INFO">Clicks the element 'css=#button-approve'.</msg>
 <arg>${APPROVE_BUTTON}</arg>
 <tag>PageContent</tag>
 <tag>Setter</tag>
 <doc>Simulates mouse click on the element found by ``selector``.</doc>
-<status status="PASS" start="2025-08-04T17:53:41.218169" elapsed="0.154403"/>
+<status status="PASS" start="2025-08-06T16:48:06.753873" elapsed="0.178622"/>
 </kw>
 <kw name="Wait For Load State" owner="Browser">
-<msg time="2025-08-04T17:53:41.374255" level="INFO">Waiting page load to state to receive networkidle in 30000.0</msg>
-<msg time="2025-08-04T17:53:41.376974" level="INFO">Load state networkidle got in 30000</msg>
+<msg time="2025-08-06T16:48:06.933592" level="INFO">Waiting page load to state to receive networkidle in 30000.0</msg>
+<msg time="2025-08-06T16:48:06.936888" level="INFO">Load state networkidle got in 30000</msg>
 <arg>networkidle</arg>
 <arg>timeout=30s</arg>
 <tag>PageContent</tag>
 <tag>Wait</tag>
 <doc>Waits that the page reaches the required load state.</doc>
-<status status="PASS" start="2025-08-04T17:53:41.372889" elapsed="0.004527"/>
+<status status="PASS" start="2025-08-06T16:48:06.932852" elapsed="0.004287"/>
 </kw>
 <kw name="Wait For Function" owner="Browser">
-<msg time="2025-08-04T17:53:41.383716" level="INFO">Wait For Function completed successfully.</msg>
+<msg time="2025-08-06T16:48:06.942588" level="INFO">Wait For Function completed successfully.</msg>
 <arg>document.readyState === 'complete'</arg>
 <arg>timeout=20s</arg>
 <tag>PageContent</tag>
 <tag>Wait</tag>
 <doc>Polls JavaScript expression or function in browser until it returns a (JavaScript) truthy value.</doc>
-<status status="PASS" start="2025-08-04T17:53:41.377730" elapsed="0.006246"/>
+<status status="PASS" start="2025-08-06T16:48:06.937410" elapsed="0.005415"/>
 </kw>
 <kw name="Log To Console" owner="BuiltIn">
 <arg>Approve button clicked, page load complete</arg>
 <doc>Logs the given message to the console.</doc>
-<status status="PASS" start="2025-08-04T17:53:41.384277" elapsed="0.000474"/>
+<status status="PASS" start="2025-08-06T16:48:06.943102" elapsed="0.000491"/>
 </kw>
 <doc>Click the Approve button and wait for page load</doc>
-<status status="PASS" start="2025-08-04T17:53:41.194901" elapsed="0.190001"/>
+<status status="PASS" start="2025-08-06T16:48:06.732292" elapsed="0.211464"/>
 </kw>
 <arg>${course}</arg>
 <doc>Verify and Add the course on the summary page</doc>
-<status status="PASS" start="2025-08-04T17:53:41.069900" elapsed="0.315216"/>
+<status status="PASS" start="2025-08-06T16:48:06.624355" elapsed="0.319611"/>
 </kw>
-<var name="${course}">&lt;CourseBuilder.Course object at 0x10e5bd7c0&gt;</var>
-<status status="PASS" start="2025-08-04T17:53:40.447847" elapsed="0.937380"/>
+<var name="${course}">&lt;CourseBuilder.Course object at 0x103bed7c0&gt;</var>
+<status status="PASS" start="2025-08-06T16:48:06.080940" elapsed="0.863132"/>
 </iter>
 <var>${course}</var>
 <value>@{courses}</value>
-<status status="PASS" start="2025-08-04T17:53:40.447527" elapsed="0.937832"/>
+<status status="PASS" start="2025-08-06T16:48:06.080569" elapsed="0.863630"/>
 </for>
 <kw name="Verify Courses Are Displayed On Overview" owner="overview.page">
 <kw name="Get Elements" owner="Browser">
-<msg time="2025-08-04T17:53:41.393636" level="INFO">Found locator('#course-name').first() Locators successfully.</msg>
-<msg time="2025-08-04T17:53:41.394018" level="INFO">${course_elements} = ['css=#course-name &gt;&gt; nth=0']</msg>
+<msg time="2025-08-06T16:48:06.954217" level="INFO">Found locator('#course-name').first() Locators successfully.</msg>
+<msg time="2025-08-06T16:48:06.954600" level="INFO">${course_elements} = ['css=#course-name &gt;&gt; nth=0']</msg>
 <var>${course_elements}</var>
 <arg>${COURSE_NAME}</arg>
 <tag>Getter</tag>
 <tag>PageContent</tag>
 <doc>Returns a reference to Playwright [https://playwright.dev/docs/api/class-locator|Locator]
 for all matched elements by ``selector``.</doc>
-<status status="PASS" start="2025-08-04T17:53:41.386347" elapsed="0.007776"/>
+<status status="PASS" start="2025-08-06T16:48:06.945153" elapsed="0.009549"/>
 </kw>
 <kw name="Get Length" owner="BuiltIn">
-<msg time="2025-08-04T17:53:41.394829" level="INFO">Length is 1.</msg>
-<msg time="2025-08-04T17:53:41.395003" level="INFO">${course_count} = 1</msg>
+<msg time="2025-08-06T16:48:06.955372" level="INFO">Length is 1.</msg>
+<msg time="2025-08-06T16:48:06.955543" level="INFO">${course_count} = 1</msg>
 <var>${course_count}</var>
 <arg>${course_elements}</arg>
 <doc>Returns and logs the length of the given item as an integer.</doc>
-<status status="PASS" start="2025-08-04T17:53:41.394410" elapsed="0.000688"/>
+<status status="PASS" start="2025-08-06T16:48:06.954974" elapsed="0.000658"/>
 </kw>
 <kw name="Get Length" owner="BuiltIn">
-<msg time="2025-08-04T17:53:41.395656" level="INFO">Length is 1.</msg>
-<msg time="2025-08-04T17:53:41.395820" level="INFO">${expected_count} = 1</msg>
+<msg time="2025-08-06T16:48:06.956241" level="INFO">Length is 1.</msg>
+<msg time="2025-08-06T16:48:06.956414" level="INFO">${expected_count} = 1</msg>
 <var>${expected_count}</var>
 <arg>${courses}</arg>
 <doc>Returns and logs the length of the given item as an integer.</doc>
-<status status="PASS" start="2025-08-04T17:53:41.395323" elapsed="0.000589"/>
+<status status="PASS" start="2025-08-06T16:48:06.955846" elapsed="0.000662"/>
 </kw>
 <kw name="Should Be Equal As Integers" owner="BuiltIn">
 <arg>${course_count}</arg>
 <arg>${expected_count}</arg>
 <arg>msg=Number of course elements (${course_count}) does not match expected (${expected_count})</arg>
 <doc>Fails if objects are unequal after converting them to integers.</doc>
-<status status="PASS" start="2025-08-04T17:53:41.396136" elapsed="0.000588"/>
+<status status="PASS" start="2025-08-06T16:48:06.956739" elapsed="0.000590"/>
 </kw>
 <kw name="Log To Console" owner="BuiltIn">
 <arg>Found ${course_count} course elements: ${course_elements}</arg>
 <doc>Logs the given message to the console.</doc>
-<status status="PASS" start="2025-08-04T17:53:41.396957" elapsed="0.000506"/>
+<status status="PASS" start="2025-08-06T16:48:06.957551" elapsed="0.000452"/>
 </kw>
 <kw name="Set Variable" owner="BuiltIn">
-<msg time="2025-08-04T17:53:41.398096" level="INFO">${index} = 0</msg>
+<msg time="2025-08-06T16:48:06.958593" level="INFO">${index} = 0</msg>
 <var>${index}</var>
 <arg>0</arg>
 <doc>Returns the given values which can then be assigned to a variables.</doc>
-<status status="PASS" start="2025-08-04T17:53:41.397716" elapsed="0.000475"/>
+<status status="PASS" start="2025-08-06T16:48:06.958234" elapsed="0.000450"/>
 </kw>
 <for flavor="IN">
 <iter>
 <kw name="Get Element" owner="Browser">
-<msg time="2025-08-04T17:53:41.404310" level="INFO">Locator found successfully.</msg>
-<msg time="2025-08-04T17:53:41.404621" level="INFO">${course_list_item} = css=.list-item[id^="enroll-"] &gt;&gt; nth=0</msg>
+<msg time="2025-08-06T16:48:06.964833" level="INFO">Locator found successfully.</msg>
+<msg time="2025-08-06T16:48:06.965139" level="INFO">${course_list_item} = css=.list-item[id^="enroll-"] &gt;&gt; nth=0</msg>
 <var>${course_list_item}</var>
 <arg>css=.list-item[id^="enroll-"] &gt;&gt; nth=${index}</arg>
 <tag>Getter</tag>
 <tag>PageContent</tag>
 <doc>Returns a reference to a Playwright [https://playwright.dev/docs/api/class-locator|Locator].</doc>
-<status status="PASS" start="2025-08-04T17:53:41.399035" elapsed="0.005691"/>
+<status status="PASS" start="2025-08-06T16:48:06.959510" elapsed="0.005726"/>
 </kw>
 <kw name="Get Attribute" owner="Browser">
-<msg time="2025-08-04T17:53:41.412868" level="INFO">Attribute is: 'enroll-Jesse Hill'</msg>
-<msg time="2025-08-04T17:53:41.413124" level="INFO">${course_id} = enroll-Jesse Hill</msg>
+<msg time="2025-08-06T16:48:06.973944" level="INFO">Attribute is: 'enroll-Kendra Bell'</msg>
+<msg time="2025-08-06T16:48:06.974191" level="INFO">${course_id} = enroll-Kendra Bell</msg>
 <var>${course_id}</var>
 <arg>${course_list_item}</arg>
 <arg>id</arg>
@@ -781,88 +786,88 @@ for all matched elements by ``selector``.</doc>
 <tag>Getter</tag>
 <tag>PageContent</tag>
 <doc>Returns the HTML ``attribute`` of the element found by ``selector``.</doc>
-<status status="PASS" start="2025-08-04T17:53:41.405010" elapsed="0.008212"/>
+<status status="PASS" start="2025-08-06T16:48:06.965508" elapsed="0.008788"/>
 </kw>
 <kw name="Should Be Equal As Strings" owner="BuiltIn">
 <arg>${course_id}</arg>
 <arg>enroll-${course.course_name}</arg>
 <arg>msg=Course ID mismatch for course ${index}, expected enroll-${course.course_name}, got ${course_id}</arg>
 <doc>Fails if objects are unequal after converting them to strings.</doc>
-<status status="PASS" start="2025-08-04T17:53:41.413501" elapsed="0.001932"/>
+<status status="PASS" start="2025-08-06T16:48:06.974576" elapsed="0.001862"/>
 </kw>
 <kw name="Log To Console" owner="BuiltIn">
 <arg>Course ${course.course_name} verification complete</arg>
 <doc>Logs the given message to the console.</doc>
-<status status="PASS" start="2025-08-04T17:53:41.415668" elapsed="0.001115"/>
+<status status="PASS" start="2025-08-06T16:48:06.976668" elapsed="0.000929"/>
 </kw>
 <kw name="Evaluate" owner="BuiltIn">
-<msg time="2025-08-04T17:53:41.417482" level="INFO">${index} = 1</msg>
+<msg time="2025-08-06T16:48:06.978471" level="INFO">${index} = 1</msg>
 <var>${index}</var>
 <arg>${index} + 1</arg>
 <doc>Evaluates the given expression in Python and returns the result.</doc>
-<status status="PASS" start="2025-08-04T17:53:41.417034" elapsed="0.000546"/>
+<status status="PASS" start="2025-08-06T16:48:06.977818" elapsed="0.000753"/>
 </kw>
-<var name="${course}">&lt;CourseBuilder.Course object at 0x10e5bd7c0&gt;</var>
-<status status="PASS" start="2025-08-04T17:53:41.398709" elapsed="0.018973"/>
+<var name="${course}">&lt;CourseBuilder.Course object at 0x103bed7c0&gt;</var>
+<status status="PASS" start="2025-08-06T16:48:06.959188" elapsed="0.019487"/>
 </iter>
 <var>${course}</var>
 <value>@{courses}</value>
-<status status="PASS" start="2025-08-04T17:53:41.398323" elapsed="0.019469"/>
+<status status="PASS" start="2025-08-06T16:48:06.958817" elapsed="0.019969"/>
 </for>
 <arg>${courses}</arg>
 <doc>Verify all course details displayed on the overview page for a list of courses</doc>
-<status status="PASS" start="2025-08-04T17:53:41.385752" elapsed="0.032193"/>
+<status status="PASS" start="2025-08-06T16:48:06.944566" elapsed="0.034373"/>
 </kw>
 <kw name="Get Length" owner="BuiltIn">
-<msg time="2025-08-04T17:53:41.418461" level="INFO">Length is 1.</msg>
-<msg time="2025-08-04T17:53:41.418615" level="INFO">${list_length} = 1</msg>
+<msg time="2025-08-06T16:48:06.979438" level="INFO">Length is 1.</msg>
+<msg time="2025-08-06T16:48:06.979598" level="INFO">${list_length} = 1</msg>
 <var>${list_length}</var>
 <arg>${courses}</arg>
 <doc>Returns and logs the length of the given item as an integer.</doc>
-<status status="PASS" start="2025-08-04T17:53:41.418155" elapsed="0.000548"/>
+<status status="PASS" start="2025-08-06T16:48:06.979148" elapsed="0.000536"/>
 </kw>
 <kw name="Evaluate" owner="BuiltIn">
-<msg time="2025-08-04T17:53:41.419441" level="INFO">${random_index} = 0</msg>
+<msg time="2025-08-06T16:48:06.980305" level="INFO">${random_index} = 0</msg>
 <var>${random_index}</var>
 <arg>random.randint(0, ${list_length}-1)</arg>
 <doc>Evaluates the given expression in Python and returns the result.</doc>
-<status status="PASS" start="2025-08-04T17:53:41.418913" elapsed="0.000635"/>
+<status status="PASS" start="2025-08-06T16:48:06.979902" elapsed="0.000494"/>
 </kw>
 <kw name="Get From List" owner="Collections">
-<msg time="2025-08-04T17:53:41.420216" level="INFO">${random_course} = &lt;CourseBuilder.Course object at 0x10e5bd7c0&gt;</msg>
+<msg time="2025-08-06T16:48:06.981048" level="INFO">${random_course} = &lt;CourseBuilder.Course object at 0x103bed7c0&gt;</msg>
 <var>${random_course}</var>
 <arg>${courses}</arg>
 <arg>${random_index}</arg>
 <doc>Returns the value specified with an ``index`` from ``list``.</doc>
-<status status="PASS" start="2025-08-04T17:53:41.419781" elapsed="0.000537"/>
+<status status="PASS" start="2025-08-06T16:48:06.980632" elapsed="0.000519"/>
 </kw>
 <kw name="Click Course Enroll Button" owner="overview.page">
 <kw name="Convert To Lower Case" owner="String">
-<msg time="2025-08-04T17:53:41.422082" level="INFO">${lowercase_course_name} = jesse hill</msg>
+<msg time="2025-08-06T16:48:06.982756" level="INFO">${lowercase_course_name} = kendra bell</msg>
 <var>${lowercase_course_name}</var>
 <arg>${course_name}</arg>
 <doc>Converts string to lower case.</doc>
-<status status="PASS" start="2025-08-04T17:53:41.421684" elapsed="0.000492"/>
+<status status="PASS" start="2025-08-06T16:48:06.982404" elapsed="0.000445"/>
 </kw>
 <kw name="Set Variable" owner="BuiltIn">
-<msg time="2025-08-04T17:53:41.422763" level="INFO">${enroll_button} = css=[id="jesse hill-course-button"]</msg>
+<msg time="2025-08-06T16:48:06.983402" level="INFO">${enroll_button} = css=[id="kendra bell-course-button"]</msg>
 <var>${enroll_button}</var>
 <arg>css=[id="${lowercase_course_name}-course-button"]</arg>
 <doc>Returns the given values which can then be assigned to a variables.</doc>
-<status status="PASS" start="2025-08-04T17:53:41.422378" elapsed="0.000479"/>
+<status status="PASS" start="2025-08-06T16:48:06.983046" elapsed="0.000449"/>
 </kw>
 <kw name="Wait For Elements State" owner="Browser">
-<msg time="2025-08-04T17:53:41.427837" level="INFO">Waited for Element with selector css=[id="jesse hill-course-button"] at state visible</msg>
+<msg time="2025-08-06T16:48:06.988755" level="INFO">Waited for Element with selector css=[id="kendra bell-course-button"] at state visible</msg>
 <arg>${enroll_button}</arg>
 <arg>visible</arg>
 <arg>timeout=10s</arg>
 <tag>PageContent</tag>
 <tag>Wait</tag>
 <doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
-<status status="PASS" start="2025-08-04T17:53:41.423068" elapsed="0.004998"/>
+<status status="PASS" start="2025-08-06T16:48:06.983701" elapsed="0.005321"/>
 </kw>
 <kw name="Get Text" owner="Browser">
-<msg time="2025-08-04T17:53:41.437946" level="INFO">Text: 'Enroll'</msg>
+<msg time="2025-08-06T16:48:06.998923" level="INFO">Text: 'Enroll'</msg>
 <arg>${enroll_button}</arg>
 <arg>==</arg>
 <arg>Enroll</arg>
@@ -870,47 +875,47 @@ for all matched elements by ``selector``.</doc>
 <tag>Getter</tag>
 <tag>PageContent</tag>
 <doc>Returns text attribute of the element found by ``selector``.</doc>
-<status status="PASS" start="2025-08-04T17:53:41.428317" elapsed="0.009843"/>
+<status status="PASS" start="2025-08-06T16:48:06.989292" elapsed="0.009849"/>
 </kw>
 <kw name="Click" owner="Browser">
-<msg time="2025-08-04T17:53:41.439178" level="INFO">Clicks the element 'css=[id="jesse hill-course-button"]'.</msg>
+<msg time="2025-08-06T16:48:07.000202" level="INFO">Clicks the element 'css=[id="kendra bell-course-button"]'.</msg>
 <arg>${enroll_button}</arg>
 <tag>PageContent</tag>
 <tag>Setter</tag>
 <doc>Simulates mouse click on the element found by ``selector``.</doc>
-<status status="PASS" start="2025-08-04T17:53:41.438525" elapsed="0.028020"/>
+<status status="PASS" start="2025-08-06T16:48:06.999527" elapsed="0.015329"/>
 </kw>
 <kw name="Wait For Load State" owner="Browser">
-<msg time="2025-08-04T17:53:41.467675" level="INFO">Waiting page load to state to receive networkidle in 30000.0</msg>
-<msg time="2025-08-04T17:53:41.470305" level="INFO">Load state networkidle got in 30000</msg>
+<msg time="2025-08-06T16:48:07.015960" level="INFO">Waiting page load to state to receive networkidle in 30000.0</msg>
+<msg time="2025-08-06T16:48:07.018479" level="INFO">Load state networkidle got in 30000</msg>
 <arg>networkidle</arg>
 <arg>timeout=30s</arg>
 <tag>PageContent</tag>
 <tag>Wait</tag>
 <doc>Waits that the page reaches the required load state.</doc>
-<status status="PASS" start="2025-08-04T17:53:41.466875" elapsed="0.003646"/>
+<status status="PASS" start="2025-08-06T16:48:07.015182" elapsed="0.003505"/>
 </kw>
 <kw name="Wait For Function" owner="Browser">
-<msg time="2025-08-04T17:53:41.475290" level="INFO">Wait For Function completed successfully.</msg>
+<msg time="2025-08-06T16:48:07.023372" level="INFO">Wait For Function completed successfully.</msg>
 <arg>document.readyState === 'complete'</arg>
 <arg>timeout=20s</arg>
 <tag>PageContent</tag>
 <tag>Wait</tag>
 <doc>Polls JavaScript expression or function in browser until it returns a (JavaScript) truthy value.</doc>
-<status status="PASS" start="2025-08-04T17:53:41.470796" elapsed="0.004727"/>
+<status status="PASS" start="2025-08-06T16:48:07.018950" elapsed="0.004666"/>
 </kw>
 <kw name="Wait For Elements State" owner="Browser">
-<msg time="2025-08-04T17:53:41.616399" level="INFO">Waited for Element with selector css=[id="jesse hill-course-button"] at state disabled</msg>
+<msg time="2025-08-06T16:48:07.064488" level="INFO">Waited for Element with selector css=[id="kendra bell-course-button"] at state disabled</msg>
 <arg>${enroll_button}</arg>
 <arg>disabled</arg>
 <arg>timeout=10s</arg>
 <tag>PageContent</tag>
 <tag>Wait</tag>
 <doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
-<status status="PASS" start="2025-08-04T17:53:41.475824" elapsed="0.140902"/>
+<status status="PASS" start="2025-08-06T16:48:07.024276" elapsed="0.040495"/>
 </kw>
 <kw name="Get Text" owner="Browser">
-<msg time="2025-08-04T17:53:41.627995" level="INFO">Text: 'Already Enrolled'</msg>
+<msg time="2025-08-06T16:48:07.075108" level="INFO">Text: 'Already Enrolled'</msg>
 <arg>${enroll_button}</arg>
 <arg>==</arg>
 <arg>Already Enrolled</arg>
@@ -918,210 +923,210 @@ for all matched elements by ``selector``.</doc>
 <tag>Getter</tag>
 <tag>PageContent</tag>
 <doc>Returns text attribute of the element found by ``selector``.</doc>
-<status status="PASS" start="2025-08-04T17:53:41.617085" elapsed="0.011144"/>
+<status status="PASS" start="2025-08-06T16:48:07.065063" elapsed="0.010276"/>
 </kw>
 <kw name="Log To Console" owner="BuiltIn">
 <arg>Course Enroll button clicked and confirmed for ${course_name}</arg>
 <doc>Logs the given message to the console.</doc>
-<status status="PASS" start="2025-08-04T17:53:41.628523" elapsed="0.000614"/>
+<status status="PASS" start="2025-08-06T16:48:07.075625" elapsed="0.000558"/>
 </kw>
 <arg>${random_course.course_name}</arg>
 <doc>Click the Enroll button for a specific course and confirm it changes to Already Enrolled</doc>
-<status status="PASS" start="2025-08-04T17:53:41.420601" elapsed="0.208713"/>
+<status status="PASS" start="2025-08-06T16:48:06.981418" elapsed="0.094925"/>
 </kw>
 <kw name="Click Enrolled Button" owner="navbar.page">
 <kw name="Wait For Navbar to load" owner="navbar.page">
 <kw name="Wait For Load State" owner="Browser">
-<msg time="2025-08-04T17:53:41.631589" level="INFO">Waiting page load to state to receive networkidle in 30000.0</msg>
-<msg time="2025-08-04T17:53:41.634748" level="INFO">Load state networkidle got in 30000</msg>
+<msg time="2025-08-06T16:48:07.078331" level="INFO">Waiting page load to state to receive networkidle in 30000.0</msg>
+<msg time="2025-08-06T16:48:07.080927" level="INFO">Load state networkidle got in 30000</msg>
 <arg>networkidle</arg>
 <arg>timeout=30s</arg>
 <tag>PageContent</tag>
 <tag>Wait</tag>
 <doc>Waits that the page reaches the required load state.</doc>
-<status status="PASS" start="2025-08-04T17:53:41.630788" elapsed="0.004285"/>
+<status status="PASS" start="2025-08-06T16:48:07.077605" elapsed="0.003554"/>
 </kw>
 <kw name="Wait For Function" owner="Browser">
-<msg time="2025-08-04T17:53:41.640415" level="INFO">Wait For Function completed successfully.</msg>
+<msg time="2025-08-06T16:48:07.085886" level="INFO">Wait For Function completed successfully.</msg>
 <arg>document.readyState === 'complete'</arg>
 <arg>timeout=20s</arg>
 <tag>PageContent</tag>
 <tag>Wait</tag>
 <doc>Polls JavaScript expression or function in browser until it returns a (JavaScript) truthy value.</doc>
-<status status="PASS" start="2025-08-04T17:53:41.635361" elapsed="0.005369"/>
+<status status="PASS" start="2025-08-06T16:48:07.081427" elapsed="0.004710"/>
 </kw>
 <kw name="Wait For Elements State" owner="Browser">
-<msg time="2025-08-04T17:53:41.645838" level="INFO">Waited for Element with selector css=#navBar at state visible</msg>
+<msg time="2025-08-06T16:48:07.091508" level="INFO">Waited for Element with selector css=#navBar at state visible</msg>
 <arg>${NAVBAR}</arg>
 <arg>visible</arg>
 <arg>timeout=20s</arg>
 <tag>PageContent</tag>
 <tag>Wait</tag>
 <doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
-<status status="PASS" start="2025-08-04T17:53:41.641020" elapsed="0.005095"/>
+<status status="PASS" start="2025-08-06T16:48:07.086419" elapsed="0.005363"/>
 </kw>
-<status status="PASS" start="2025-08-04T17:53:41.630151" elapsed="0.016143"/>
+<status status="PASS" start="2025-08-06T16:48:07.077141" elapsed="0.014814"/>
 </kw>
 <kw name="Wait For Elements State" owner="Browser">
-<msg time="2025-08-04T17:53:41.651787" level="INFO">Waited for Element with selector css=#enrolled-button at state visible</msg>
+<msg time="2025-08-06T16:48:07.097252" level="INFO">Waited for Element with selector css=#enrolled-button at state visible</msg>
 <arg>${ENROLLED_BUTTON}</arg>
 <arg>visible</arg>
 <arg>timeout=10s</arg>
 <tag>PageContent</tag>
 <tag>Wait</tag>
 <doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
-<status status="PASS" start="2025-08-04T17:53:41.646551" elapsed="0.005637"/>
+<status status="PASS" start="2025-08-06T16:48:07.092204" elapsed="0.005332"/>
 </kw>
 <kw name="Click" owner="Browser">
-<msg time="2025-08-04T17:53:41.653246" level="INFO">Clicks the element 'css=#enrolled-button'.</msg>
+<msg time="2025-08-06T16:48:07.098598" level="INFO">Clicks the element 'css=#enrolled-button'.</msg>
 <arg>${ENROLLED_BUTTON}</arg>
 <tag>PageContent</tag>
 <tag>Setter</tag>
 <doc>Simulates mouse click on the element found by ``selector``.</doc>
-<status status="PASS" start="2025-08-04T17:53:41.652499" elapsed="0.160594"/>
+<status status="PASS" start="2025-08-06T16:48:07.097838" elapsed="0.198839"/>
 </kw>
 <kw name="Wait For Load State" owner="Browser">
-<msg time="2025-08-04T17:53:41.814079" level="INFO">Waiting page load to state to receive networkidle in 30000.0</msg>
-<msg time="2025-08-04T17:53:41.815840" level="INFO">Load state networkidle got in 30000</msg>
+<msg time="2025-08-06T16:48:07.297582" level="INFO">Waiting page load to state to receive networkidle in 30000.0</msg>
+<msg time="2025-08-06T16:48:07.299268" level="INFO">Load state networkidle got in 30000</msg>
 <arg>networkidle</arg>
 <arg>timeout=30s</arg>
 <tag>PageContent</tag>
 <tag>Wait</tag>
 <doc>Waits that the page reaches the required load state.</doc>
-<status status="PASS" start="2025-08-04T17:53:41.813346" elapsed="0.002649"/>
+<status status="PASS" start="2025-08-06T16:48:07.296938" elapsed="0.002487"/>
 </kw>
 <kw name="Wait For Function" owner="Browser">
-<msg time="2025-08-04T17:53:41.819987" level="INFO">Wait For Function completed successfully.</msg>
+<msg time="2025-08-06T16:48:07.303038" level="INFO">Wait For Function completed successfully.</msg>
 <arg>document.readyState === 'complete'</arg>
 <arg>timeout=20s</arg>
 <tag>PageContent</tag>
 <tag>Wait</tag>
 <doc>Polls JavaScript expression or function in browser until it returns a (JavaScript) truthy value.</doc>
-<status status="PASS" start="2025-08-04T17:53:41.816211" elapsed="0.003999"/>
+<status status="PASS" start="2025-08-06T16:48:07.299625" elapsed="0.003582"/>
 </kw>
 <kw name="Log To Console" owner="BuiltIn">
 <arg>Enrolled button clicked</arg>
 <doc>Logs the given message to the console.</doc>
-<status status="PASS" start="2025-08-04T17:53:41.820498" elapsed="0.000419"/>
+<status status="PASS" start="2025-08-06T16:48:07.303420" elapsed="0.000279"/>
 </kw>
 <doc>Click the Enrolled button on the overview page</doc>
-<status status="PASS" start="2025-08-04T17:53:41.629607" elapsed="0.191473"/>
+<status status="PASS" start="2025-08-06T16:48:07.076621" elapsed="0.227187"/>
 </kw>
 <kw name="Click Unenroll Button" owner="enrolled.page">
 <kw name="Wait For Enrolled Page To Load" owner="enrolled.page">
 <kw name="Wait For Load State" owner="Browser">
-<msg time="2025-08-04T17:53:41.822955" level="INFO">Waiting page load to state to receive networkidle in 30000.0</msg>
-<msg time="2025-08-04T17:53:41.825341" level="INFO">Load state networkidle got in 30000</msg>
+<msg time="2025-08-06T16:48:07.305335" level="INFO">Waiting page load to state to receive networkidle in 30000.0</msg>
+<msg time="2025-08-06T16:48:07.307465" level="INFO">Load state networkidle got in 30000</msg>
 <arg>networkidle</arg>
 <arg>timeout=30s</arg>
 <tag>PageContent</tag>
 <tag>Wait</tag>
 <doc>Waits that the page reaches the required load state.</doc>
-<status status="PASS" start="2025-08-04T17:53:41.822329" elapsed="0.003283"/>
+<status status="PASS" start="2025-08-06T16:48:07.304789" elapsed="0.002894"/>
 </kw>
 <kw name="Wait For Function" owner="Browser">
-<msg time="2025-08-04T17:53:41.830137" level="INFO">Wait For Function completed successfully.</msg>
+<msg time="2025-08-06T16:48:07.311518" level="INFO">Wait For Function completed successfully.</msg>
 <arg>document.readyState === 'complete'</arg>
 <arg>timeout=20s</arg>
 <tag>PageContent</tag>
 <tag>Wait</tag>
 <doc>Polls JavaScript expression or function in browser until it returns a (JavaScript) truthy value.</doc>
-<status status="PASS" start="2025-08-04T17:53:41.825938" elapsed="0.004422"/>
+<status status="PASS" start="2025-08-06T16:48:07.307902" elapsed="0.003795"/>
 </kw>
 <kw name="Log To Console" owner="BuiltIn">
 <arg>Enrolled page loaded</arg>
 <doc>Logs the given message to the console.</doc>
-<status status="PASS" start="2025-08-04T17:53:41.830619" elapsed="0.000415"/>
+<status status="PASS" start="2025-08-06T16:48:07.311914" elapsed="0.000284"/>
 </kw>
 <doc>Wait for the enrolled course page to fully load</doc>
-<status status="PASS" start="2025-08-04T17:53:41.821898" elapsed="0.009272"/>
+<status status="PASS" start="2025-08-06T16:48:07.304422" elapsed="0.007885"/>
 </kw>
 <kw name="Wait For Elements State" owner="Browser">
-<msg time="2025-08-04T17:53:41.836062" level="INFO">Waited for Element with selector css=.course-bottom button.button-danger at state visible</msg>
+<msg time="2025-08-06T16:48:07.316191" level="INFO">Waited for Element with selector css=.course-bottom button.button-danger at state visible</msg>
 <arg>${UNENROLL_BUTTON}</arg>
 <arg>visible</arg>
 <arg>timeout=10s</arg>
 <tag>PageContent</tag>
 <tag>Wait</tag>
 <doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
-<status status="PASS" start="2025-08-04T17:53:41.831370" elapsed="0.004947"/>
+<status status="PASS" start="2025-08-06T16:48:07.312469" elapsed="0.003919"/>
 </kw>
 <kw name="Click" owner="Browser">
-<msg time="2025-08-04T17:53:41.837379" level="INFO">Clicks the element 'css=.course-bottom button.button-danger'.</msg>
+<msg time="2025-08-06T16:48:07.317210" level="INFO">Clicks the element 'css=.course-bottom button.button-danger'.</msg>
 <arg>${UNENROLL_BUTTON}</arg>
 <tag>PageContent</tag>
 <tag>Setter</tag>
 <doc>Simulates mouse click on the element found by ``selector``.</doc>
-<status status="PASS" start="2025-08-04T17:53:41.836681" elapsed="0.027228"/>
+<status status="PASS" start="2025-08-06T16:48:07.316674" elapsed="0.213969"/>
 </kw>
 <kw name="Wait For Load State" owner="Browser">
-<msg time="2025-08-04T17:53:41.865027" level="INFO">Waiting page load to state to receive networkidle in 30000.0</msg>
-<msg time="2025-08-04T17:53:41.867203" level="INFO">Load state networkidle got in 30000</msg>
+<msg time="2025-08-06T16:48:07.531746" level="INFO">Waiting page load to state to receive networkidle in 30000.0</msg>
+<msg time="2025-08-06T16:48:07.534559" level="INFO">Load state networkidle got in 30000</msg>
 <arg>networkidle</arg>
 <arg>timeout=30s</arg>
 <tag>PageContent</tag>
 <tag>Wait</tag>
 <doc>Waits that the page reaches the required load state.</doc>
-<status status="PASS" start="2025-08-04T17:53:41.864224" elapsed="0.003233"/>
+<status status="PASS" start="2025-08-06T16:48:07.530975" elapsed="0.003885"/>
 </kw>
 <kw name="Wait For Function" owner="Browser">
-<msg time="2025-08-04T17:53:41.872279" level="INFO">Wait For Function completed successfully.</msg>
+<msg time="2025-08-06T16:48:07.539983" level="INFO">Wait For Function completed successfully.</msg>
 <arg>document.readyState === 'complete'</arg>
 <arg>timeout=20s</arg>
 <tag>PageContent</tag>
 <tag>Wait</tag>
 <doc>Polls JavaScript expression or function in browser until it returns a (JavaScript) truthy value.</doc>
-<status status="PASS" start="2025-08-04T17:53:41.867849" elapsed="0.004665"/>
+<status status="PASS" start="2025-08-06T16:48:07.535171" elapsed="0.005054"/>
 </kw>
 <kw name="Log To Console" owner="BuiltIn">
 <arg>Unenroll button clicked, page load complete</arg>
 <doc>Logs the given message to the console.</doc>
-<status status="PASS" start="2025-08-04T17:53:41.872792" elapsed="0.000540"/>
+<status status="PASS" start="2025-08-06T16:48:07.540521" elapsed="0.000509"/>
 </kw>
 <doc>Click the Unenroll button and wait for page load</doc>
-<status status="PASS" start="2025-08-04T17:53:41.821341" elapsed="0.052209"/>
+<status status="PASS" start="2025-08-06T16:48:07.304010" elapsed="0.237395"/>
 </kw>
 <kw name="Verify No Courses Message On Enrolled Page" owner="enrolled.page">
 <kw name="Wait For Enrolled Page To Load" owner="enrolled.page">
 <kw name="Wait For Load State" owner="Browser">
-<msg time="2025-08-04T17:53:41.875958" level="INFO">Waiting page load to state to receive networkidle in 30000.0</msg>
-<msg time="2025-08-04T17:53:41.878594" level="INFO">Load state networkidle got in 30000</msg>
+<msg time="2025-08-06T16:48:07.543825" level="INFO">Waiting page load to state to receive networkidle in 30000.0</msg>
+<msg time="2025-08-06T16:48:07.546340" level="INFO">Load state networkidle got in 30000</msg>
 <arg>networkidle</arg>
 <arg>timeout=30s</arg>
 <tag>PageContent</tag>
 <tag>Wait</tag>
 <doc>Waits that the page reaches the required load state.</doc>
-<status status="PASS" start="2025-08-04T17:53:41.874951" elapsed="0.003916"/>
+<status status="PASS" start="2025-08-06T16:48:07.543037" elapsed="0.003543"/>
 </kw>
 <kw name="Wait For Function" owner="Browser">
-<msg time="2025-08-04T17:53:41.884571" level="INFO">Wait For Function completed successfully.</msg>
+<msg time="2025-08-06T16:48:07.551791" level="INFO">Wait For Function completed successfully.</msg>
 <arg>document.readyState === 'complete'</arg>
 <arg>timeout=20s</arg>
 <tag>PageContent</tag>
 <tag>Wait</tag>
 <doc>Polls JavaScript expression or function in browser until it returns a (JavaScript) truthy value.</doc>
-<status status="PASS" start="2025-08-04T17:53:41.879163" elapsed="0.005674"/>
+<status status="PASS" start="2025-08-06T16:48:07.546860" elapsed="0.005183"/>
 </kw>
 <kw name="Log To Console" owner="BuiltIn">
 <arg>Enrolled page loaded</arg>
 <doc>Logs the given message to the console.</doc>
-<status status="PASS" start="2025-08-04T17:53:41.885138" elapsed="0.000455"/>
+<status status="PASS" start="2025-08-06T16:48:07.552329" elapsed="0.000469"/>
 </kw>
 <doc>Wait for the enrolled course page to fully load</doc>
-<status status="PASS" start="2025-08-04T17:53:41.874458" elapsed="0.011284"/>
+<status status="PASS" start="2025-08-06T16:48:07.542476" elapsed="0.010468"/>
 </kw>
 <kw name="Wait For Elements State" owner="Browser">
-<msg time="2025-08-04T17:53:42.069127" level="INFO">Waited for Element with selector css=#no-courses-message at state visible</msg>
+<msg time="2025-08-06T16:48:07.636692" level="INFO">Waited for Element with selector css=#no-courses-message at state visible</msg>
 <arg>${NO_COURSES_MESSAGE}</arg>
 <arg>visible</arg>
 <arg>timeout=10s</arg>
 <tag>PageContent</tag>
 <tag>Wait</tag>
 <doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
-<status status="PASS" start="2025-08-04T17:53:41.885963" elapsed="0.183490"/>
+<status status="PASS" start="2025-08-06T16:48:07.553162" elapsed="0.083921"/>
 </kw>
 <kw name="Get Text" owner="Browser">
-<msg time="2025-08-04T17:53:42.082342" level="INFO">Text: 'Not enrolled in any courses yet'</msg>
+<msg time="2025-08-06T16:48:07.649497" level="INFO">Text: 'Not enrolled in any courses yet'</msg>
 <arg>${NO_COURSES_HEADING}</arg>
 <arg>==</arg>
 <arg>Not enrolled in any courses yet</arg>
@@ -1129,10 +1134,10 @@ for all matched elements by ``selector``.</doc>
 <tag>Getter</tag>
 <tag>PageContent</tag>
 <doc>Returns text attribute of the element found by ``selector``.</doc>
-<status status="PASS" start="2025-08-04T17:53:42.069789" elapsed="0.012790"/>
+<status status="PASS" start="2025-08-06T16:48:07.637451" elapsed="0.012279"/>
 </kw>
 <kw name="Get Text" owner="Browser">
-<msg time="2025-08-04T17:53:42.093406" level="INFO">Text: "Have a look at 'Enroll' to find a course that suits you"</msg>
+<msg time="2025-08-06T16:48:07.659618" level="INFO">Text: "Have a look at 'Enroll' to find a course that suits you"</msg>
 <arg>${NO_COURSES_TEXT}</arg>
 <arg>==</arg>
 <arg>Have a look at 'Enroll' to find a course that suits you</arg>
@@ -1140,29 +1145,29 @@ for all matched elements by ``selector``.</doc>
 <tag>Getter</tag>
 <tag>PageContent</tag>
 <doc>Returns text attribute of the element found by ``selector``.</doc>
-<status status="PASS" start="2025-08-04T17:53:42.082876" elapsed="0.010769"/>
+<status status="PASS" start="2025-08-06T16:48:07.650018" elapsed="0.009828"/>
 </kw>
 <kw name="Log To Console" owner="BuiltIn">
 <arg>No courses message verified</arg>
 <doc>Logs the given message to the console.</doc>
-<status status="PASS" start="2025-08-04T17:53:42.093934" elapsed="0.000414"/>
+<status status="PASS" start="2025-08-06T16:48:07.660129" elapsed="0.000485"/>
 </kw>
 <doc>Verify the no courses message displayed after unenrolling</doc>
-<status status="PASS" start="2025-08-04T17:53:41.873892" elapsed="0.220601"/>
+<status status="PASS" start="2025-08-06T16:48:07.541812" elapsed="0.118973"/>
 </kw>
 <kw name="Close Browser" owner="Browser" type="TEARDOWN">
-<msg time="2025-08-04T17:53:42.367192" level="INFO">Closed browser</msg>
+<msg time="2025-08-06T16:48:07.950649" level="INFO">Closed browser</msg>
 <tag>BrowserControl</tag>
 <tag>Setter</tag>
 <doc>Closes the current browser.</doc>
-<status status="PASS" start="2025-08-04T17:53:42.094854" elapsed="0.272608"/>
+<status status="PASS" start="2025-08-06T16:48:07.661148" elapsed="0.289761"/>
 </kw>
 <doc>E2E scenario Login Create enroll</doc>
 <tag>E2E</tag>
-<status status="PASS" start="2025-08-04T17:53:35.693289" elapsed="6.674309"/>
+<status status="PASS" start="2025-08-06T16:47:57.841688" elapsed="10.109355"/>
 </test>
 <meta name="Suite">Training Applicatie: Regressie Testen</meta>
-<status status="PASS" start="2025-08-04T17:53:35.362162" elapsed="7.010919"/>
+<status status="PASS" start="2025-08-06T16:47:57.446872" elapsed="10.507115"/>
 </suite>
 <statistics>
 <total>
@@ -1176,6 +1181,5 @@ for all matched elements by ``selector``.</doc>
 </suite>
 </statistics>
 <errors>
-<msg time="2025-08-04T17:53:35.393748" level="WARN">Error in file '/Users/dietervanlangenaker/IdeaProjects/Training App/resources/config/config.robot' on line 26: The '[Return]' setting is deprecated. Use the 'RETURN' statement instead.</msg>
 </errors>
 </robot>

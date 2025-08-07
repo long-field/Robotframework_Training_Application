@@ -1,6 +1,5 @@
 *** Settings ***
-Library    String
-Library    Browser
+Resource   ../config/config.robot
 Resource   ../data/login_data.robot
 
 *** Variables ***

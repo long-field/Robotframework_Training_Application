@@ -1,7 +1,5 @@
 *** Settings ***
-Library    Browser
-Library    String
-Library    DateTime
+Resource   ../config/config.robot
 
 
 *** Variables ***

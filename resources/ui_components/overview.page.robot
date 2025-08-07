@@ -1,8 +1,5 @@
 *** Settings ***
-Library    Browser
-Library    String
-Library    DateTime
-Library    Collections
+Resource   ../config/config.robot
 
 *** Variables ***
 ${COURSE_NAME}                      css=#course-name

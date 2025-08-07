@@ -6,18 +6,17 @@ from faker import Faker
 from robot.api.deco import keyword
 
 def get_random_image():
-    """Returns a random image path from a predefined list."""
     image_paths = [
         "resources/data/images/343Guilty.webp",
         "resources/data/images/C-3PO.webp",
         "resources/data/images/gunslinger.jpg",
         "resources/data/images/major.jpeg",
-        "resources/data/images/Mona_Lisa.jpg",
         "resources/data/images/R2D2.webp",
         "resources/data/images/roy.jpg",
         "resources/data/images/south-park-awesom-o-robot-mens-tri-blend-t-shirt-759731_1445x.webp",
         "resources/data/images/terminator.webp",
-        "resources/data/images/walle.jpg"
+        "resources/data/images/walle.jpg",
+        "resources/data/images/hal.png"
     ]
     return random.choice(image_paths)
 
@@ -86,8 +85,6 @@ class Course:
         self.course_given_by = kwargs.get("given_by")
         self.course_phonenumber = kwargs.get("phonenumber")
         self.course_email = kwargs.get("email")
-
-
 
 class CourseLocation(enum.Enum):
     ANTWERPEN = "Antwerpen"

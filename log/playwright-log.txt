@@ -1,247 +1,249 @@
-{"level":30,"time":"2025-08-04T15:53:36.155Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Listening on 127.0.0.1:62407"}
-(node:68476) DeprecationWarning: Calling start() is no longer necessary. It can be safely omitted.
+{"level":30,"time":"2025-08-06T14:47:58.666Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Listening on 127.0.0.1:54929"}
+(node:27990) DeprecationWarning: Calling start() is no longer necessary. It can be safely omitted.
 (Use `node --trace-deprecation ...` to show where the warning was created)
-{"level":30,"time":"2025-08-04T15:53:37.177Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method newBrowser"}
-{"level":30,"time":"2025-08-04T15:53:37.720Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Adding browser to stack: chromium, version: 139.0.7258.5"}
-{"level":30,"time":"2025-08-04T15:53:37.721Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method newBrowser"}
-{"level":30,"time":"2025-08-04T15:53:37.721Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Adding 0 contexts to browser"}
-{"level":30,"time":"2025-08-04T15:53:37.731Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method newContext"}
-{"level":30,"time":"2025-08-04T15:53:37.731Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Creating new context with options: {\"acceptDownloads\":true,\"bypassCSP\":false,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":false,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":null}"}
-{"level":30,"time":"2025-08-04T15:53:37.731Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@b4741c76aa3ccd2f30ece4af8e14cccb\"},\"headless\":false,\"_contextStack\":[],\"id\":\"browser=f3786060-0e47-49cc-bad8-a0e35dcbffcb\"}"}
-{"level":30,"time":"2025-08-04T15:53:37.731Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Trace file: "}
-{"level":30,"time":"2025-08-04T15:53:37.760Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Setting default timeout for context context=f3ff7d08-10b9-48ba-928e-58d0f1b5b695 to 10000"}
-{"level":30,"time":"2025-08-04T15:53:37.761Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method newContext"}
-{"level":30,"time":"2025-08-04T15:53:37.760Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Changed active context: context=f3ff7d08-10b9-48ba-928e-58d0f1b5b695"}
-{"level":30,"time":"2025-08-04T15:53:37.765Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method newPage"}
-{"level":30,"time":"2025-08-04T15:53:37.766Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@b4741c76aa3ccd2f30ece4af8e14cccb\"},\"headless\":false,\"_contextStack\":[{\"id\":\"context=f3ff7d08-10b9-48ba-928e-58d0f1b5b695\",\"c\":{\"_type\":\"BrowserContext\",\"_guid\":\"browser-context@6a8bc9f8015941819fc32697eb377e78\"},\"pageStack\":[],\"options\":{\"acceptDownloads\":true,\"bypassCSP\":false,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":false,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":null},\"traceFile\":\"\"}],\"id\":\"browser=f3786060-0e47-49cc-bad8-a0e35dcbffcb\"}"}
-{"level":30,"time":"2025-08-04T15:53:38.256Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Video path: undefined"}
-{"level":30,"time":"2025-08-04T15:53:38.256Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Changed active page"}
-{"level":30,"time":"2025-08-04T15:53:39.549Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method newPage"}
-{"level":30,"time":"2025-08-04T15:53:39.554Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method WaitForPageLoadState"}
-{"level":30,"time":"2025-08-04T15:53:39.554Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"timeout: 30000 state: domcontentloaded"}
-{"level":30,"time":"2025-08-04T15:53:39.556Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method WaitForPageLoadState"}
-{"level":30,"time":"2025-08-04T15:53:39.579Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method WaitForPageLoadState"}
-{"level":30,"time":"2025-08-04T15:53:39.579Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"timeout: 20000 state: networkidle"}
-{"level":30,"time":"2025-08-04T15:53:40.182Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method WaitForPageLoadState"}
-{"level":30,"time":"2025-08-04T15:53:40.189Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"unparsed args: document.readyState === 'complete', , {\"timeout\": 15000.0}"}
-{"level":30,"time":"2025-08-04T15:53:40.217Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method waitForElementState"}
-{"level":30,"time":"2025-08-04T15:53:40.217Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=.login-card in page."}
-{"level":30,"time":"2025-08-04T15:53:40.235Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method waitForElementState"}
-{"level":30,"time":"2025-08-04T15:53:40.238Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method fillText"}
-{"level":30,"time":"2025-08-04T15:53:40.239Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=#input-username in page."}
-{"level":30,"time":"2025-08-04T15:53:40.249Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method fillText"}
-{"level":30,"time":"2025-08-04T15:53:40.252Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method fillText"}
-{"level":30,"time":"2025-08-04T15:53:40.252Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=#input-password in page."}
-{"level":30,"time":"2025-08-04T15:53:40.259Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method fillText"}
-{"level":30,"time":"2025-08-04T15:53:40.265Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method click"}
-{"level":30,"time":"2025-08-04T15:53:40.265Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=#button-login in page."}
-{"level":30,"time":"2025-08-04T15:53:40.388Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method click"}
-{"level":30,"time":"2025-08-04T15:53:40.451Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method WaitForPageLoadState"}
-{"level":30,"time":"2025-08-04T15:53:40.451Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"timeout: 30000 state: networkidle"}
-{"level":30,"time":"2025-08-04T15:53:40.452Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method WaitForPageLoadState"}
-{"level":30,"time":"2025-08-04T15:53:40.455Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"unparsed args: document.readyState === 'complete', , {\"timeout\": 20000.0}"}
-{"level":30,"time":"2025-08-04T15:53:40.459Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method waitForElementState"}
-{"level":30,"time":"2025-08-04T15:53:40.459Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=#navBar in page."}
-{"level":30,"time":"2025-08-04T15:53:40.462Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method waitForElementState"}
-{"level":30,"time":"2025-08-04T15:53:40.465Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method waitForElementState"}
-{"level":30,"time":"2025-08-04T15:53:40.465Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=#create-course-button in page."}
-{"level":30,"time":"2025-08-04T15:53:40.468Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method waitForElementState"}
-{"level":30,"time":"2025-08-04T15:53:40.471Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method click"}
-{"level":30,"time":"2025-08-04T15:53:40.471Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=#create-course-button in page."}
-{"level":30,"time":"2025-08-04T15:53:40.637Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method click"}
-{"level":30,"time":"2025-08-04T15:53:40.640Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method WaitForPageLoadState"}
-{"level":30,"time":"2025-08-04T15:53:40.640Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"timeout: 30000 state: networkidle"}
-{"level":30,"time":"2025-08-04T15:53:40.640Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method WaitForPageLoadState"}
-{"level":30,"time":"2025-08-04T15:53:40.643Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"unparsed args: document.readyState === 'complete', , {\"timeout\": 20000.0}"}
-{"level":30,"time":"2025-08-04T15:53:40.650Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method WaitForPageLoadState"}
-{"level":30,"time":"2025-08-04T15:53:40.650Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"timeout: 20000 state: networkidle"}
-{"level":30,"time":"2025-08-04T15:53:40.650Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method WaitForPageLoadState"}
-{"level":30,"time":"2025-08-04T15:53:40.653Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"unparsed args: document.readyState === 'complete', , {\"timeout\": 15000.0}"}
-{"level":30,"time":"2025-08-04T15:53:40.658Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method waitForElementState"}
-{"level":30,"time":"2025-08-04T15:53:40.658Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=#create-course-form-card in page."}
-{"level":30,"time":"2025-08-04T15:53:40.661Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method waitForElementState"}
-{"level":30,"time":"2025-08-04T15:53:40.664Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method fillText"}
-{"level":30,"time":"2025-08-04T15:53:40.664Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=#input-course-name in page."}
-{"level":30,"time":"2025-08-04T15:53:40.669Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method fillText"}
-{"level":30,"time":"2025-08-04T15:53:40.675Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method fillText"}
-{"level":30,"time":"2025-08-04T15:53:40.675Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=#textarea-description in page."}
-{"level":30,"time":"2025-08-04T15:53:40.681Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method fillText"}
-{"level":30,"time":"2025-08-04T15:53:40.688Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method click"}
-{"level":30,"time":"2025-08-04T15:53:40.688Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=input[name=\"input-type\"][value=\"Workshop\"] in page."}
-{"level":30,"time":"2025-08-04T15:53:40.779Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method click"}
-{"level":30,"time":"2025-08-04T15:53:40.784Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Reading multiplepart uploadFileBySelector"}
-{"level":30,"time":"2025-08-04T15:53:40.785Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=#image-upload in page."}
-{"level":30,"time":"2025-08-04T15:53:40.785Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Uploading file(s) /Users/dietervanlangenaker/IdeaProjects/Training App/resources/data/images/Mona_Lisa.jpg to css=#image-upload"}
-{"level":30,"time":"2025-08-04T15:53:40.802Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method selectOption"}
-{"level":30,"time":"2025-08-04T15:53:40.802Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=#select-location in page."}
-{"level":30,"time":"2025-08-04T15:53:40.817Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Option entries: 5"}
-{"level":30,"time":"2025-08-04T15:53:40.818Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method selectOption"}
-{"level":30,"time":"2025-08-04T15:53:40.818Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Selected entries: 1"}
-{"level":30,"time":"2025-08-04T15:53:40.823Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method fillText"}
-{"level":30,"time":"2025-08-04T15:53:40.823Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=#input-date in page."}
-{"level":30,"time":"2025-08-04T15:53:40.828Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method fillText"}
-{"level":30,"time":"2025-08-04T15:53:40.833Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method fillText"}
-{"level":30,"time":"2025-08-04T15:53:40.833Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=#input-time-start in page."}
-{"level":30,"time":"2025-08-04T15:53:40.844Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method fillText"}
-{"level":30,"time":"2025-08-04T15:53:40.848Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method fillText"}
-{"level":30,"time":"2025-08-04T15:53:40.848Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=#input-time-end in page."}
-{"level":30,"time":"2025-08-04T15:53:40.853Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method fillText"}
-{"level":30,"time":"2025-08-04T15:53:40.857Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method fillText"}
-{"level":30,"time":"2025-08-04T15:53:40.857Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=#input-teacher in page."}
-{"level":30,"time":"2025-08-04T15:53:40.863Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method fillText"}
-{"level":30,"time":"2025-08-04T15:53:40.867Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method fillText"}
-{"level":30,"time":"2025-08-04T15:53:40.868Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=#input-contact-email in page."}
-{"level":30,"time":"2025-08-04T15:53:40.873Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method fillText"}
-{"level":30,"time":"2025-08-04T15:53:40.878Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method click"}
-{"level":30,"time":"2025-08-04T15:53:40.878Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=#button-add-course in page."}
-{"level":30,"time":"2025-08-04T15:53:41.068Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method click"}
-{"level":30,"time":"2025-08-04T15:53:41.074Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method WaitForPageLoadState"}
-{"level":30,"time":"2025-08-04T15:53:41.074Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"timeout: 30000 state: networkidle"}
-{"level":30,"time":"2025-08-04T15:53:41.074Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method WaitForPageLoadState"}
-{"level":30,"time":"2025-08-04T15:53:41.077Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"unparsed args: document.readyState === 'complete', , {\"timeout\": 20000.0}"}
-{"level":30,"time":"2025-08-04T15:53:41.083Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method waitForElementState"}
-{"level":30,"time":"2025-08-04T15:53:41.083Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=.course-data in page."}
-{"level":30,"time":"2025-08-04T15:53:41.085Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method waitForElementState"}
-{"level":30,"time":"2025-08-04T15:53:41.089Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method waitForElementState"}
-{"level":30,"time":"2025-08-04T15:53:41.089Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=.left-column in page."}
-{"level":30,"time":"2025-08-04T15:53:41.092Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method waitForElementState"}
-{"level":30,"time":"2025-08-04T15:53:41.099Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method waitForElementState"}
-{"level":30,"time":"2025-08-04T15:53:41.099Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=#course-name in page."}
-{"level":30,"time":"2025-08-04T15:53:41.102Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method waitForElementState"}
-{"level":30,"time":"2025-08-04T15:53:41.106Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method getText"}
-{"level":30,"time":"2025-08-04T15:53:41.106Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=#course-name in page."}
-{"level":30,"time":"2025-08-04T15:53:41.114Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Retrieved text for element css=#course-name containing Jesse Hill"}
-{"level":30,"time":"2025-08-04T15:53:41.114Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method getText"}
-{"level":30,"time":"2025-08-04T15:53:41.118Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method getText"}
-{"level":30,"time":"2025-08-04T15:53:41.118Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=#course-description in page."}
-{"level":30,"time":"2025-08-04T15:53:41.126Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Retrieved text for element css=#course-description containing Sign law wife health."}
-{"level":30,"time":"2025-08-04T15:53:41.126Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method getText"}
-{"level":30,"time":"2025-08-04T15:53:41.130Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method getText"}
-{"level":30,"time":"2025-08-04T15:53:41.130Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=#course-location p in page."}
-{"level":30,"time":"2025-08-04T15:53:41.138Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Retrieved text for element css=#course-location p containing Gent"}
-{"level":30,"time":"2025-08-04T15:53:41.138Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method getText"}
-{"level":30,"time":"2025-08-04T15:53:41.142Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method getText"}
-{"level":30,"time":"2025-08-04T15:53:41.142Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=#course-teacher p in page."}
-{"level":30,"time":"2025-08-04T15:53:41.150Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Retrieved text for element css=#course-teacher p containing Jeremy Adkins"}
-{"level":30,"time":"2025-08-04T15:53:41.150Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method getText"}
-{"level":30,"time":"2025-08-04T15:53:41.153Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method getText"}
-{"level":30,"time":"2025-08-04T15:53:41.153Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=#course-date p in page."}
-{"level":30,"time":"2025-08-04T15:53:41.160Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Retrieved text for element css=#course-date p containing 19-02-2031"}
-{"level":30,"time":"2025-08-04T15:53:41.160Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method getText"}
-{"level":30,"time":"2025-08-04T15:53:41.163Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method getText"}
-{"level":30,"time":"2025-08-04T15:53:41.163Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=#course-time p in page."}
-{"level":30,"time":"2025-08-04T15:53:41.171Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Retrieved text for element css=#course-time p containing 10:00 - 18:00"}
-{"level":30,"time":"2025-08-04T15:53:41.171Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method getText"}
-{"level":30,"time":"2025-08-04T15:53:41.175Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method getText"}
-{"level":30,"time":"2025-08-04T15:53:41.175Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=#course-type p in page."}
-{"level":30,"time":"2025-08-04T15:53:41.182Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Retrieved text for element css=#course-type p containing Workshop"}
-{"level":30,"time":"2025-08-04T15:53:41.182Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method getText"}
-{"level":30,"time":"2025-08-04T15:53:41.186Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method getText"}
-{"level":30,"time":"2025-08-04T15:53:41.186Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=#course-email p in page."}
-{"level":30,"time":"2025-08-04T15:53:41.192Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Retrieved text for element css=#course-email p containing brittany25@example.org"}
-{"level":30,"time":"2025-08-04T15:53:41.192Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method getText"}
-{"level":30,"time":"2025-08-04T15:53:41.197Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method WaitForPageLoadState"}
-{"level":30,"time":"2025-08-04T15:53:41.197Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"timeout: 30000 state: networkidle"}
-{"level":30,"time":"2025-08-04T15:53:41.198Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method WaitForPageLoadState"}
-{"level":30,"time":"2025-08-04T15:53:41.200Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"unparsed args: document.readyState === 'complete', , {\"timeout\": 20000.0}"}
-{"level":30,"time":"2025-08-04T15:53:41.205Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method waitForElementState"}
-{"level":30,"time":"2025-08-04T15:53:41.205Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=.course-data in page."}
-{"level":30,"time":"2025-08-04T15:53:41.207Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method waitForElementState"}
-{"level":30,"time":"2025-08-04T15:53:41.209Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method waitForElementState"}
-{"level":30,"time":"2025-08-04T15:53:41.209Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=.left-column in page."}
-{"level":30,"time":"2025-08-04T15:53:41.211Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method waitForElementState"}
-{"level":30,"time":"2025-08-04T15:53:41.215Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method waitForElementState"}
-{"level":30,"time":"2025-08-04T15:53:41.215Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=#button-approve in page."}
-{"level":30,"time":"2025-08-04T15:53:41.217Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method waitForElementState"}
-{"level":30,"time":"2025-08-04T15:53:41.220Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method click"}
-{"level":30,"time":"2025-08-04T15:53:41.220Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=#button-approve in page."}
-{"level":30,"time":"2025-08-04T15:53:41.371Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method click"}
-{"level":30,"time":"2025-08-04T15:53:41.375Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method WaitForPageLoadState"}
-{"level":30,"time":"2025-08-04T15:53:41.375Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"timeout: 30000 state: networkidle"}
-{"level":30,"time":"2025-08-04T15:53:41.376Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method WaitForPageLoadState"}
-{"level":30,"time":"2025-08-04T15:53:41.380Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"unparsed args: document.readyState === 'complete', , {\"timeout\": 20000.0}"}
-{"level":30,"time":"2025-08-04T15:53:41.388Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method getElements"}
-{"level":30,"time":"2025-08-04T15:53:41.388Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is disabled, return Locator: css=#course-name in page."}
-{"level":30,"time":"2025-08-04T15:53:41.388Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Wait element to reach attached state."}
-{"level":30,"time":"2025-08-04T15:53:41.392Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Found 1 elements."}
-{"level":30,"time":"2025-08-04T15:53:41.393Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method getElements"}
-{"level":30,"time":"2025-08-04T15:53:41.401Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method getElement"}
-{"level":30,"time":"2025-08-04T15:53:41.401Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=.list-item[id^=\"enroll-\"] >> nth=0 in page."}
-{"level":30,"time":"2025-08-04T15:53:41.403Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method getElement"}
-{"level":30,"time":"2025-08-04T15:53:41.407Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method getElementAttribute"}
-{"level":30,"time":"2025-08-04T15:53:41.407Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=.list-item[id^=\"enroll-\"] >> nth=0 in page."}
-{"level":30,"time":"2025-08-04T15:53:41.412Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Retrieved attribute for element css=.list-item[id^=\"enroll-\"] >> nth=0 containing enroll-Jesse Hill"}
-{"level":30,"time":"2025-08-04T15:53:41.412Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method getElementAttribute"}
-{"level":30,"time":"2025-08-04T15:53:41.425Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method waitForElementState"}
-{"level":30,"time":"2025-08-04T15:53:41.425Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=[id=\"jesse hill-course-button\"] in page."}
-{"level":30,"time":"2025-08-04T15:53:41.427Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method waitForElementState"}
-{"level":30,"time":"2025-08-04T15:53:41.430Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method getText"}
-{"level":30,"time":"2025-08-04T15:53:41.430Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=[id=\"jesse hill-course-button\"] in page."}
-{"level":30,"time":"2025-08-04T15:53:41.437Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Retrieved text for element css=[id=\"jesse hill-course-button\"] containing Enroll"}
-{"level":30,"time":"2025-08-04T15:53:41.437Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method getText"}
-{"level":30,"time":"2025-08-04T15:53:41.440Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method click"}
-{"level":30,"time":"2025-08-04T15:53:41.440Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=[id=\"jesse hill-course-button\"] in page."}
-{"level":30,"time":"2025-08-04T15:53:41.465Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method click"}
-{"level":30,"time":"2025-08-04T15:53:41.468Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method WaitForPageLoadState"}
-{"level":30,"time":"2025-08-04T15:53:41.469Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"timeout: 30000 state: networkidle"}
-{"level":30,"time":"2025-08-04T15:53:41.469Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method WaitForPageLoadState"}
-{"level":30,"time":"2025-08-04T15:53:41.472Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"unparsed args: document.readyState === 'complete', , {\"timeout\": 20000.0}"}
-{"level":30,"time":"2025-08-04T15:53:41.478Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method waitForElementState"}
-{"level":30,"time":"2025-08-04T15:53:41.478Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=[id=\"jesse hill-course-button\"] in page."}
-{"level":30,"time":"2025-08-04T15:53:41.615Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method waitForElementState"}
-{"level":30,"time":"2025-08-04T15:53:41.619Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method getText"}
-{"level":30,"time":"2025-08-04T15:53:41.619Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=[id=\"jesse hill-course-button\"] in page."}
-{"level":30,"time":"2025-08-04T15:53:41.627Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Retrieved text for element css=[id=\"jesse hill-course-button\"] containing Already Enrolled"}
-{"level":30,"time":"2025-08-04T15:53:41.627Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method getText"}
-{"level":30,"time":"2025-08-04T15:53:41.633Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method WaitForPageLoadState"}
-{"level":30,"time":"2025-08-04T15:53:41.633Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"timeout: 30000 state: networkidle"}
-{"level":30,"time":"2025-08-04T15:53:41.634Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method WaitForPageLoadState"}
-{"level":30,"time":"2025-08-04T15:53:41.637Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"unparsed args: document.readyState === 'complete', , {\"timeout\": 20000.0}"}
-{"level":30,"time":"2025-08-04T15:53:41.643Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method waitForElementState"}
-{"level":30,"time":"2025-08-04T15:53:41.643Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=#navBar in page."}
-{"level":30,"time":"2025-08-04T15:53:41.645Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method waitForElementState"}
-{"level":30,"time":"2025-08-04T15:53:41.648Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method waitForElementState"}
-{"level":30,"time":"2025-08-04T15:53:41.648Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=#enrolled-button in page."}
-{"level":30,"time":"2025-08-04T15:53:41.651Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method waitForElementState"}
-{"level":30,"time":"2025-08-04T15:53:41.654Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method click"}
-{"level":30,"time":"2025-08-04T15:53:41.654Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=#enrolled-button in page."}
-{"level":30,"time":"2025-08-04T15:53:41.812Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method click"}
-{"level":30,"time":"2025-08-04T15:53:41.815Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method WaitForPageLoadState"}
-{"level":30,"time":"2025-08-04T15:53:41.815Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"timeout: 30000 state: networkidle"}
-{"level":30,"time":"2025-08-04T15:53:41.815Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method WaitForPageLoadState"}
-{"level":30,"time":"2025-08-04T15:53:41.817Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"unparsed args: document.readyState === 'complete', , {\"timeout\": 20000.0}"}
-{"level":30,"time":"2025-08-04T15:53:41.824Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method WaitForPageLoadState"}
-{"level":30,"time":"2025-08-04T15:53:41.824Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"timeout: 30000 state: networkidle"}
-{"level":30,"time":"2025-08-04T15:53:41.824Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method WaitForPageLoadState"}
-{"level":30,"time":"2025-08-04T15:53:41.827Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"unparsed args: document.readyState === 'complete', , {\"timeout\": 20000.0}"}
-{"level":30,"time":"2025-08-04T15:53:41.833Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method waitForElementState"}
-{"level":30,"time":"2025-08-04T15:53:41.833Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=.course-bottom button.button-danger in page."}
-{"level":30,"time":"2025-08-04T15:53:41.835Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method waitForElementState"}
-{"level":30,"time":"2025-08-04T15:53:41.838Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method click"}
-{"level":30,"time":"2025-08-04T15:53:41.838Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=.course-bottom button.button-danger in page."}
-{"level":30,"time":"2025-08-04T15:53:41.863Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method click"}
-{"level":30,"time":"2025-08-04T15:53:41.866Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method WaitForPageLoadState"}
-{"level":30,"time":"2025-08-04T15:53:41.866Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"timeout: 30000 state: networkidle"}
-{"level":30,"time":"2025-08-04T15:53:41.866Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method WaitForPageLoadState"}
-{"level":30,"time":"2025-08-04T15:53:41.869Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"unparsed args: document.readyState === 'complete', , {\"timeout\": 20000.0}"}
-{"level":30,"time":"2025-08-04T15:53:41.877Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method WaitForPageLoadState"}
-{"level":30,"time":"2025-08-04T15:53:41.877Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"timeout: 30000 state: networkidle"}
-{"level":30,"time":"2025-08-04T15:53:41.878Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method WaitForPageLoadState"}
-{"level":30,"time":"2025-08-04T15:53:41.881Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"unparsed args: document.readyState === 'complete', , {\"timeout\": 20000.0}"}
-{"level":30,"time":"2025-08-04T15:53:41.888Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method waitForElementState"}
-{"level":30,"time":"2025-08-04T15:53:41.888Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=#no-courses-message in page."}
-{"level":30,"time":"2025-08-04T15:53:42.068Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method waitForElementState"}
-{"level":30,"time":"2025-08-04T15:53:42.071Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method getText"}
-{"level":30,"time":"2025-08-04T15:53:42.072Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=#no-courses-message h3 in page."}
-{"level":30,"time":"2025-08-04T15:53:42.081Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Retrieved text for element css=#no-courses-message h3 containing Not enrolled in any courses yet"}
-{"level":30,"time":"2025-08-04T15:53:42.081Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method getText"}
-{"level":30,"time":"2025-08-04T15:53:42.084Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method getText"}
-{"level":30,"time":"2025-08-04T15:53:42.085Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=#no-courses-message p in page."}
-{"level":30,"time":"2025-08-04T15:53:42.092Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Retrieved text for element css=#no-courses-message p containing Have a look at 'Enroll' to find a course that suits you"}
-{"level":30,"time":"2025-08-04T15:53:42.092Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method getText"}
-{"level":30,"time":"2025-08-04T15:53:42.096Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method closeBrowser"}
-{"level":30,"time":"2025-08-04T15:53:42.112Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Removed page=b347350d-579d-42fc-8b3e-9fc48bf6939f from context=f3ff7d08-10b9-48ba-928e-58d0f1b5b695 page stack"}
-{"level":30,"time":"2025-08-04T15:53:42.366Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method closeBrowser"}
+{"level":30,"time":"2025-08-06T14:47:59.742Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method newBrowser"}
+{"level":30,"time":"2025-08-06T14:48:00.359Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Adding browser to stack: chromium, version: 139.0.7258.5"}
+{"level":30,"time":"2025-08-06T14:48:00.359Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method newBrowser"}
+{"level":30,"time":"2025-08-06T14:48:00.359Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Adding 0 contexts to browser"}
+{"level":30,"time":"2025-08-06T14:48:00.374Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method newContext"}
+{"level":30,"time":"2025-08-06T14:48:00.375Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Creating new context with options: {\"acceptDownloads\":true,\"bypassCSP\":false,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":false,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":null}"}
+{"level":30,"time":"2025-08-06T14:48:00.375Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@8873a5e712fb78888198bffc60ff287f\"},\"headless\":false,\"_contextStack\":[],\"id\":\"browser=99745bca-8aea-4c14-8a05-8d9880ee541e\"}"}
+{"level":30,"time":"2025-08-06T14:48:00.375Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Trace file: "}
+{"level":30,"time":"2025-08-06T14:48:00.400Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Setting default timeout for context context=b8380aff-b942-4413-8791-f56b2643da43 to 40000"}
+{"level":30,"time":"2025-08-06T14:48:00.401Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method newContext"}
+{"level":30,"time":"2025-08-06T14:48:00.401Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Changed active context: context=b8380aff-b942-4413-8791-f56b2643da43"}
+{"level":30,"time":"2025-08-06T14:48:00.406Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method newPage"}
+{"level":30,"time":"2025-08-06T14:48:00.406Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@8873a5e712fb78888198bffc60ff287f\"},\"headless\":false,\"_contextStack\":[{\"id\":\"context=b8380aff-b942-4413-8791-f56b2643da43\",\"c\":{\"_type\":\"BrowserContext\",\"_guid\":\"browser-context@3a924403f2e35c712b3f453a55f8f99c\"},\"pageStack\":[],\"options\":{\"acceptDownloads\":true,\"bypassCSP\":false,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":false,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":null},\"traceFile\":\"\"}],\"id\":\"browser=99745bca-8aea-4c14-8a05-8d9880ee541e\"}"}
+{"level":30,"time":"2025-08-06T14:48:00.918Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Video path: undefined"}
+{"level":30,"time":"2025-08-06T14:48:00.918Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Changed active page"}
+{"level":30,"time":"2025-08-06T14:48:04.997Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method newPage"}
+{"level":30,"time":"2025-08-06T14:48:05.002Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method WaitForPageLoadState"}
+{"level":30,"time":"2025-08-06T14:48:05.002Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"timeout: 30000 state: domcontentloaded"}
+{"level":30,"time":"2025-08-06T14:48:05.004Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method WaitForPageLoadState"}
+{"level":30,"time":"2025-08-06T14:48:05.035Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method WaitForPageLoadState"}
+{"level":30,"time":"2025-08-06T14:48:05.035Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"timeout: 20000 state: networkidle"}
+{"level":30,"time":"2025-08-06T14:48:05.798Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method WaitForPageLoadState"}
+{"level":30,"time":"2025-08-06T14:48:05.804Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"unparsed args: document.readyState === 'complete', , {\"timeout\": 15000.0}"}
+{"level":30,"time":"2025-08-06T14:48:05.830Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2025-08-06T14:48:05.830Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=.login-card in page."}
+{"level":30,"time":"2025-08-06T14:48:05.847Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2025-08-06T14:48:05.850Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method fillText"}
+{"level":30,"time":"2025-08-06T14:48:05.850Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=#input-username in page."}
+{"level":30,"time":"2025-08-06T14:48:05.860Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method fillText"}
+{"level":30,"time":"2025-08-06T14:48:05.864Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method fillText"}
+{"level":30,"time":"2025-08-06T14:48:05.864Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=#input-password in page."}
+{"level":30,"time":"2025-08-06T14:48:05.871Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method fillText"}
+{"level":30,"time":"2025-08-06T14:48:05.876Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method click"}
+{"level":30,"time":"2025-08-06T14:48:05.877Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=#button-login in page."}
+{"level":30,"time":"2025-08-06T14:48:06.013Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method click"}
+{"level":30,"time":"2025-08-06T14:48:06.085Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method WaitForPageLoadState"}
+{"level":30,"time":"2025-08-06T14:48:06.085Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"timeout: 30000 state: networkidle"}
+{"level":30,"time":"2025-08-06T14:48:06.085Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method WaitForPageLoadState"}
+{"level":30,"time":"2025-08-06T14:48:06.089Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"unparsed args: document.readyState === 'complete', , {\"timeout\": 20000.0}"}
+{"level":30,"time":"2025-08-06T14:48:06.094Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2025-08-06T14:48:06.094Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=#navBar in page."}
+{"level":30,"time":"2025-08-06T14:48:06.096Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2025-08-06T14:48:06.099Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2025-08-06T14:48:06.099Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=#create-course-button in page."}
+{"level":30,"time":"2025-08-06T14:48:06.102Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2025-08-06T14:48:06.105Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method click"}
+{"level":30,"time":"2025-08-06T14:48:06.105Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=#create-course-button in page."}
+{"level":30,"time":"2025-08-06T14:48:06.210Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method click"}
+{"level":30,"time":"2025-08-06T14:48:06.213Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method WaitForPageLoadState"}
+{"level":30,"time":"2025-08-06T14:48:06.213Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"timeout: 30000 state: networkidle"}
+{"level":30,"time":"2025-08-06T14:48:06.214Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method WaitForPageLoadState"}
+{"level":30,"time":"2025-08-06T14:48:06.217Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"unparsed args: document.readyState === 'complete', , {\"timeout\": 20000.0}"}
+{"level":30,"time":"2025-08-06T14:48:06.262Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method WaitForPageLoadState"}
+{"level":30,"time":"2025-08-06T14:48:06.262Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"timeout: 20000 state: networkidle"}
+{"level":30,"time":"2025-08-06T14:48:06.263Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method WaitForPageLoadState"}
+{"level":30,"time":"2025-08-06T14:48:06.265Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"unparsed args: document.readyState === 'complete', , {\"timeout\": 15000.0}"}
+{"level":30,"time":"2025-08-06T14:48:06.270Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2025-08-06T14:48:06.270Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=#create-course-form-card in page."}
+{"level":30,"time":"2025-08-06T14:48:06.273Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2025-08-06T14:48:06.276Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method fillText"}
+{"level":30,"time":"2025-08-06T14:48:06.276Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=#input-course-name in page."}
+{"level":30,"time":"2025-08-06T14:48:06.281Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method fillText"}
+{"level":30,"time":"2025-08-06T14:48:06.285Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method fillText"}
+{"level":30,"time":"2025-08-06T14:48:06.286Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=#textarea-description in page."}
+{"level":30,"time":"2025-08-06T14:48:06.291Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method fillText"}
+{"level":30,"time":"2025-08-06T14:48:06.297Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method click"}
+{"level":30,"time":"2025-08-06T14:48:06.297Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=input[name=\"input-type\"][value=\"Theory\"] in page."}
+{"level":30,"time":"2025-08-06T14:48:06.328Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method click"}
+{"level":30,"time":"2025-08-06T14:48:06.335Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Reading multiplepart uploadFileBySelector"}
+{"level":30,"time":"2025-08-06T14:48:06.336Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=#image-upload in page."}
+{"level":30,"time":"2025-08-06T14:48:06.336Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Uploading file(s) /Users/dietervanlangenaker/IdeaProjects/Training App/resources/data/images/roy.jpg to css=#image-upload"}
+{"level":30,"time":"2025-08-06T14:48:06.355Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method selectOption"}
+{"level":30,"time":"2025-08-06T14:48:06.355Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=#select-location in page."}
+{"level":30,"time":"2025-08-06T14:48:06.373Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Option entries: 5"}
+{"level":30,"time":"2025-08-06T14:48:06.373Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method selectOption"}
+{"level":30,"time":"2025-08-06T14:48:06.373Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Selected entries: 1"}
+{"level":30,"time":"2025-08-06T14:48:06.378Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method fillText"}
+{"level":30,"time":"2025-08-06T14:48:06.379Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=#input-date in page."}
+{"level":30,"time":"2025-08-06T14:48:06.385Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method fillText"}
+{"level":30,"time":"2025-08-06T14:48:06.390Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method fillText"}
+{"level":30,"time":"2025-08-06T14:48:06.390Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=#input-time-start in page."}
+{"level":30,"time":"2025-08-06T14:48:06.395Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method fillText"}
+{"level":30,"time":"2025-08-06T14:48:06.399Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method fillText"}
+{"level":30,"time":"2025-08-06T14:48:06.400Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=#input-time-end in page."}
+{"level":30,"time":"2025-08-06T14:48:06.405Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method fillText"}
+{"level":30,"time":"2025-08-06T14:48:06.409Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method fillText"}
+{"level":30,"time":"2025-08-06T14:48:06.409Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=#input-teacher in page."}
+{"level":30,"time":"2025-08-06T14:48:06.414Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method fillText"}
+{"level":30,"time":"2025-08-06T14:48:06.418Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method fillText"}
+{"level":30,"time":"2025-08-06T14:48:06.418Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=#input-contact-email in page."}
+{"level":30,"time":"2025-08-06T14:48:06.424Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method fillText"}
+{"level":30,"time":"2025-08-06T14:48:06.429Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method click"}
+{"level":30,"time":"2025-08-06T14:48:06.429Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=#button-add-course in page."}
+{"level":30,"time":"2025-08-06T14:48:06.622Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method click"}
+{"level":30,"time":"2025-08-06T14:48:06.627Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method WaitForPageLoadState"}
+{"level":30,"time":"2025-08-06T14:48:06.627Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"timeout: 30000 state: networkidle"}
+{"level":30,"time":"2025-08-06T14:48:06.627Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method WaitForPageLoadState"}
+{"level":30,"time":"2025-08-06T14:48:06.630Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"unparsed args: document.readyState === 'complete', , {\"timeout\": 20000.0}"}
+{"level":30,"time":"2025-08-06T14:48:06.634Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2025-08-06T14:48:06.634Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=.course-data in page."}
+{"level":30,"time":"2025-08-06T14:48:06.636Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2025-08-06T14:48:06.639Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2025-08-06T14:48:06.639Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=.left-column in page."}
+{"level":30,"time":"2025-08-06T14:48:06.641Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2025-08-06T14:48:06.648Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2025-08-06T14:48:06.648Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=#course-name in page."}
+{"level":30,"time":"2025-08-06T14:48:06.650Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2025-08-06T14:48:06.653Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method getText"}
+{"level":30,"time":"2025-08-06T14:48:06.653Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=#course-name in page."}
+{"level":30,"time":"2025-08-06T14:48:06.661Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Retrieved text for element css=#course-name containing Kendra Bell"}
+{"level":30,"time":"2025-08-06T14:48:06.661Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method getText"}
+{"level":30,"time":"2025-08-06T14:48:06.664Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method getText"}
+{"level":30,"time":"2025-08-06T14:48:06.664Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=#course-description in page."}
+{"level":30,"time":"2025-08-06T14:48:06.672Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Retrieved text for element css=#course-description containing Do note guy fight along if."}
+{"level":30,"time":"2025-08-06T14:48:06.672Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method getText"}
+{"level":30,"time":"2025-08-06T14:48:06.675Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method getText"}
+{"level":30,"time":"2025-08-06T14:48:06.675Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=#course-location p in page."}
+{"level":30,"time":"2025-08-06T14:48:06.682Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Retrieved text for element css=#course-location p containing Antwerpen"}
+{"level":30,"time":"2025-08-06T14:48:06.682Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method getText"}
+{"level":30,"time":"2025-08-06T14:48:06.686Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method getText"}
+{"level":30,"time":"2025-08-06T14:48:06.686Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=#course-teacher p in page."}
+{"level":30,"time":"2025-08-06T14:48:06.692Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Retrieved text for element css=#course-teacher p containing Shawn Gross"}
+{"level":30,"time":"2025-08-06T14:48:06.692Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method getText"}
+{"level":30,"time":"2025-08-06T14:48:06.695Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method getText"}
+{"level":30,"time":"2025-08-06T14:48:06.695Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=#course-date p in page."}
+{"level":30,"time":"2025-08-06T14:48:06.701Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Retrieved text for element css=#course-date p containing 21-02-2031"}
+{"level":30,"time":"2025-08-06T14:48:06.701Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method getText"}
+{"level":30,"time":"2025-08-06T14:48:06.704Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method getText"}
+{"level":30,"time":"2025-08-06T14:48:06.704Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=#course-time p in page."}
+{"level":30,"time":"2025-08-06T14:48:06.711Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Retrieved text for element css=#course-time p containing 10:00 - 18:00"}
+{"level":30,"time":"2025-08-06T14:48:06.711Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method getText"}
+{"level":30,"time":"2025-08-06T14:48:06.714Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method getText"}
+{"level":30,"time":"2025-08-06T14:48:06.714Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=#course-type p in page."}
+{"level":30,"time":"2025-08-06T14:48:06.720Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Retrieved text for element css=#course-type p containing Theory"}
+{"level":30,"time":"2025-08-06T14:48:06.721Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method getText"}
+{"level":30,"time":"2025-08-06T14:48:06.724Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method getText"}
+{"level":30,"time":"2025-08-06T14:48:06.724Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=#course-email p in page."}
+{"level":30,"time":"2025-08-06T14:48:06.730Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Retrieved text for element css=#course-email p containing williammorgan@example.net"}
+{"level":30,"time":"2025-08-06T14:48:06.730Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method getText"}
+{"level":30,"time":"2025-08-06T14:48:06.735Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method WaitForPageLoadState"}
+{"level":30,"time":"2025-08-06T14:48:06.735Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"timeout: 30000 state: networkidle"}
+{"level":30,"time":"2025-08-06T14:48:06.735Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method WaitForPageLoadState"}
+{"level":30,"time":"2025-08-06T14:48:06.737Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"unparsed args: document.readyState === 'complete', , {\"timeout\": 20000.0}"}
+{"level":30,"time":"2025-08-06T14:48:06.741Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2025-08-06T14:48:06.741Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=.course-data in page."}
+{"level":30,"time":"2025-08-06T14:48:06.743Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2025-08-06T14:48:06.746Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2025-08-06T14:48:06.746Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=.left-column in page."}
+{"level":30,"time":"2025-08-06T14:48:06.747Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2025-08-06T14:48:06.751Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2025-08-06T14:48:06.751Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=#button-approve in page."}
+{"level":30,"time":"2025-08-06T14:48:06.752Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2025-08-06T14:48:06.755Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method click"}
+{"level":30,"time":"2025-08-06T14:48:06.755Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=#button-approve in page."}
+{"level":30,"time":"2025-08-06T14:48:06.931Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method click"}
+{"level":30,"time":"2025-08-06T14:48:06.935Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method WaitForPageLoadState"}
+{"level":30,"time":"2025-08-06T14:48:06.935Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"timeout: 30000 state: networkidle"}
+{"level":30,"time":"2025-08-06T14:48:06.936Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method WaitForPageLoadState"}
+{"level":30,"time":"2025-08-06T14:48:06.939Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"unparsed args: document.readyState === 'complete', , {\"timeout\": 20000.0}"}
+{"level":30,"time":"2025-08-06T14:48:06.947Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method getElements"}
+{"level":30,"time":"2025-08-06T14:48:06.947Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is disabled, return Locator: css=#course-name in page."}
+{"level":30,"time":"2025-08-06T14:48:06.947Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Wait element to reach attached state."}
+{"level":30,"time":"2025-08-06T14:48:06.953Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Found 1 elements."}
+{"level":30,"time":"2025-08-06T14:48:06.953Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method getElements"}
+{"level":30,"time":"2025-08-06T14:48:06.961Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method getElement"}
+{"level":30,"time":"2025-08-06T14:48:06.961Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=.list-item[id^=\"enroll-\"] >> nth=0 in page."}
+{"level":30,"time":"2025-08-06T14:48:06.964Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method getElement"}
+{"level":30,"time":"2025-08-06T14:48:06.967Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method getElementAttribute"}
+{"level":30,"time":"2025-08-06T14:48:06.967Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=.list-item[id^=\"enroll-\"] >> nth=0 in page."}
+{"level":30,"time":"2025-08-06T14:48:06.973Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Retrieved attribute for element css=.list-item[id^=\"enroll-\"] >> nth=0 containing enroll-Kendra Bell"}
+{"level":30,"time":"2025-08-06T14:48:06.973Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method getElementAttribute"}
+{"level":30,"time":"2025-08-06T14:48:06.985Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2025-08-06T14:48:06.985Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=[id=\"kendra bell-course-button\"] in page."}
+{"level":30,"time":"2025-08-06T14:48:06.988Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2025-08-06T14:48:06.991Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method getText"}
+{"level":30,"time":"2025-08-06T14:48:06.991Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=[id=\"kendra bell-course-button\"] in page."}
+{"level":30,"time":"2025-08-06T14:48:06.998Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Retrieved text for element css=[id=\"kendra bell-course-button\"] containing Enroll"}
+{"level":30,"time":"2025-08-06T14:48:06.998Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method getText"}
+{"level":30,"time":"2025-08-06T14:48:07.001Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method click"}
+{"level":30,"time":"2025-08-06T14:48:07.001Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=[id=\"kendra bell-course-button\"] in page."}
+{"level":30,"time":"2025-08-06T14:48:07.014Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method click"}
+{"level":30,"time":"2025-08-06T14:48:07.017Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method WaitForPageLoadState"}
+{"level":30,"time":"2025-08-06T14:48:07.017Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"timeout: 30000 state: networkidle"}
+{"level":30,"time":"2025-08-06T14:48:07.017Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method WaitForPageLoadState"}
+{"level":30,"time":"2025-08-06T14:48:07.020Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"unparsed args: document.readyState === 'complete', , {\"timeout\": 20000.0}"}
+{"level":30,"time":"2025-08-06T14:48:07.026Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2025-08-06T14:48:07.026Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=[id=\"kendra bell-course-button\"] in page."}
+{"level":30,"time":"2025-08-06T14:48:07.063Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2025-08-06T14:48:07.066Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method getText"}
+{"level":30,"time":"2025-08-06T14:48:07.067Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=[id=\"kendra bell-course-button\"] in page."}
+{"level":30,"time":"2025-08-06T14:48:07.074Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Retrieved text for element css=[id=\"kendra bell-course-button\"] containing Already Enrolled"}
+{"level":30,"time":"2025-08-06T14:48:07.074Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method getText"}
+{"level":30,"time":"2025-08-06T14:48:07.079Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method WaitForPageLoadState"}
+{"level":30,"time":"2025-08-06T14:48:07.079Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"timeout: 30000 state: networkidle"}
+{"level":30,"time":"2025-08-06T14:48:07.080Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method WaitForPageLoadState"}
+{"level":30,"time":"2025-08-06T14:48:07.083Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"unparsed args: document.readyState === 'complete', , {\"timeout\": 20000.0}"}
+{"level":30,"time":"2025-08-06T14:48:07.088Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2025-08-06T14:48:07.088Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=#navBar in page."}
+{"level":30,"time":"2025-08-06T14:48:07.090Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2025-08-06T14:48:07.094Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2025-08-06T14:48:07.094Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=#enrolled-button in page."}
+{"level":30,"time":"2025-08-06T14:48:07.096Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2025-08-06T14:48:07.099Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method click"}
+{"level":30,"time":"2025-08-06T14:48:07.099Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=#enrolled-button in page."}
+{"level":30,"time":"2025-08-06T14:48:07.296Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method click"}
+{"level":30,"time":"2025-08-06T14:48:07.298Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method WaitForPageLoadState"}
+{"level":30,"time":"2025-08-06T14:48:07.298Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"timeout: 30000 state: networkidle"}
+{"level":30,"time":"2025-08-06T14:48:07.298Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method WaitForPageLoadState"}
+{"level":30,"time":"2025-08-06T14:48:07.301Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"unparsed args: document.readyState === 'complete', , {\"timeout\": 20000.0}"}
+{"level":30,"time":"2025-08-06T14:48:07.306Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method WaitForPageLoadState"}
+{"level":30,"time":"2025-08-06T14:48:07.306Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"timeout: 30000 state: networkidle"}
+{"level":30,"time":"2025-08-06T14:48:07.307Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method WaitForPageLoadState"}
+{"level":30,"time":"2025-08-06T14:48:07.309Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"unparsed args: document.readyState === 'complete', , {\"timeout\": 20000.0}"}
+{"level":30,"time":"2025-08-06T14:48:07.313Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2025-08-06T14:48:07.314Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=.course-bottom button.button-danger in page."}
+{"level":30,"time":"2025-08-06T14:48:07.315Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2025-08-06T14:48:07.318Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method click"}
+{"level":30,"time":"2025-08-06T14:48:07.318Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=.course-bottom button.button-danger in page."}
+{"level":30,"time":"2025-08-06T14:48:07.529Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method click"}
+{"level":30,"time":"2025-08-06T14:48:07.533Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method WaitForPageLoadState"}
+{"level":30,"time":"2025-08-06T14:48:07.533Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"timeout: 30000 state: networkidle"}
+{"level":30,"time":"2025-08-06T14:48:07.533Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method WaitForPageLoadState"}
+{"level":30,"time":"2025-08-06T14:48:07.537Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"unparsed args: document.readyState === 'complete', , {\"timeout\": 20000.0}"}
+{"level":30,"time":"2025-08-06T14:48:07.545Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method WaitForPageLoadState"}
+{"level":30,"time":"2025-08-06T14:48:07.545Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"timeout: 30000 state: networkidle"}
+{"level":30,"time":"2025-08-06T14:48:07.545Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method WaitForPageLoadState"}
+{"level":30,"time":"2025-08-06T14:48:07.549Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"unparsed args: document.readyState === 'complete', , {\"timeout\": 20000.0}"}
+{"level":30,"time":"2025-08-06T14:48:07.555Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2025-08-06T14:48:07.555Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=#no-courses-message in page."}
+{"level":30,"time":"2025-08-06T14:48:07.635Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2025-08-06T14:48:07.640Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method getText"}
+{"level":30,"time":"2025-08-06T14:48:07.640Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=#no-courses-message h3 in page."}
+{"level":30,"time":"2025-08-06T14:48:07.648Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Retrieved text for element css=#no-courses-message h3 containing Not enrolled in any courses yet"}
+{"level":30,"time":"2025-08-06T14:48:07.648Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method getText"}
+{"level":30,"time":"2025-08-06T14:48:07.651Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method getText"}
+{"level":30,"time":"2025-08-06T14:48:07.652Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Strict mode is enabled, find Locator with css=#no-courses-message p in page."}
+{"level":30,"time":"2025-08-06T14:48:07.658Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Retrieved text for element css=#no-courses-message p containing Have a look at 'Enroll' to find a course that suits you"}
+{"level":30,"time":"2025-08-06T14:48:07.658Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method getText"}
+{"level":30,"time":"2025-08-06T14:48:07.662Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method closeBrowser"}
+{"level":30,"time":"2025-08-06T14:48:07.690Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Removed page=1b2cd1f9-05b2-438b-b7cf-a2b0693e27e4 from context=b8380aff-b942-4413-8791-f56b2643da43 page stack"}
+{"level":30,"time":"2025-08-06T14:48:07.950Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method closeBrowser"}
+{"level":30,"time":"2025-08-06T14:48:07.952Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-08-06T14:48:07.952Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method getBrowserCatalog"}
 ================= Original suppressed error =================
 Error: Browser has been closed.
     at PlaywrightState.getActiveBrowser (/Users/dietervanlangenaker/IdeaProjects/Training App/.venv/lib/python3.12/site-packages/Browser/wrapper/index.js:12227:15)
@@ -255,22 +257,7 @@ Error: Browser has been closed.
     at endReadableNT (node:internal/streams/readable:1698:12)
     at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
 =============================================================
-{"level":30,"time":"2025-08-04T15:53:42.371Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method getBrowserCatalog"}
-{"level":30,"time":"2025-08-04T15:53:42.372Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method getBrowserCatalog"}
-================= Original suppressed error =================
-Error: Browser has been closed.
-    at PlaywrightState.getActiveBrowser (/Users/dietervanlangenaker/IdeaProjects/Training App/.venv/lib/python3.12/site-packages/Browser/wrapper/index.js:12227:15)
-    at PlaywrightServer.getActiveBrowser (/Users/dietervanlangenaker/IdeaProjects/Training App/.venv/lib/python3.12/site-packages/Browser/wrapper/index.js:13124:59)
-    at PlaywrightServer.setTimeout (/Users/dietervanlangenaker/IdeaProjects/Training App/.venv/lib/python3.12/site-packages/Browser/wrapper/index.js:13372:57)
-    at Object.onReceiveHalfClose (/Users/dietervanlangenaker/IdeaProjects/Training App/.venv/lib/python3.12/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server.js:1461:25)
-    at BaseServerInterceptingCall.maybePushNextMessage (/Users/dietervanlangenaker/IdeaProjects/Training App/.venv/lib/python3.12/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:575:31)
-    at BaseServerInterceptingCall.handleEndEvent (/Users/dietervanlangenaker/IdeaProjects/Training App/.venv/lib/python3.12/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:615:14)
-    at ServerHttp2Stream.<anonymous> (/Users/dietervanlangenaker/IdeaProjects/Training App/.venv/lib/python3.12/site-packages/Browser/wrapper/node_modules/@grpc/grpc-js/build/src/server-interceptors.js:382:18)
-    at ServerHttp2Stream.emit (node:events:530:35)
-    at endReadableNT (node:internal/streams/readable:1698:12)
-    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
-=============================================================
-{"level":30,"time":"2025-08-04T15:53:42.376Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method getBrowserCatalog"}
-{"level":30,"time":"2025-08-04T15:53:42.376Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method getBrowserCatalog"}
-{"level":30,"time":"2025-08-04T15:53:44.416Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method closeAllBrowsers"}
-{"level":30,"time":"2025-08-04T15:53:44.416Z","pid":68476,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method closeAllBrowsers"}
+{"level":30,"time":"2025-08-06T14:48:07.957Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-08-06T14:48:07.958Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-08-06T14:48:10.011Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"Start of node method closeAllBrowsers"}
+{"level":30,"time":"2025-08-06T14:48:10.011Z","pid":27990,"hostname":"MacBook-Pro-van-Dieter.local","msg":"End of node method closeAllBrowsers"}

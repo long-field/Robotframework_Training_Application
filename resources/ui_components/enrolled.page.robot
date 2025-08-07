@@ -1,8 +1,5 @@
 *** Settings ***
-Library    Browser
-Library    String
-Library    DateTime
-
+Resource   ../config/config.robot
 *** Variables ***
 ${UNENROLL_BUTTON}          css=.course-bottom button.button-danger
 ${NO_COURSES_MESSAGE}       css=#no-courses-message

@@ -1,7 +1,5 @@
 *** Settings ***
 Resource        ../resources/config/config.robot
-Resource        ../resources/data/data_keywords.robot
-Resource        ../resources/ui_components/training_application_resources.robot
 Test Setup      Open Training Application In New Browser
 Test Teardown   Close Browser
 Default Tags    regressie
@@ -12,7 +10,7 @@ Training Application E2E
     [Documentation]    E2E scenario Login Create enroll
     [Tags]    E2E
     Training_Application login
-    ${courses}   Create Courses Test Data   1   faker
+    ${courses}   Create Courses Test Data
     FOR    ${course}    IN    @{courses}
     Click Create Course Button
     Fill And Add Course on Create Course Page   ${course}
@@ -30,9 +28,8 @@ Training Application E2E
 Add 10 Courses
     [Documentation]    Training app E2E scenario
     [Tags]    E2E
-    Open Training Application In New Browser
     Training_Application login
-    ${courses}   Create Courses Test Data   10   faker
+    ${courses}   Create Courses Test Data   10
     FOR    ${course}    IN    @{courses}
         Click Create Course Button
         Fill Create Course Form    ${course}
