@@ -1,6 +1,5 @@
 .venv/
 /resources/data/login_data.robot
 /log/
-requirements.txt
 Training App.iml
 
