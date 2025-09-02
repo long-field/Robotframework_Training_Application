@@ -1,5 +1,6 @@
 .venv/
 /resources/data/login_data.robot
 /log/
-Training App.iml
+/Training App.iml
+/.idea/
 

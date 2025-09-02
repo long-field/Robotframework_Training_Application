@@ -1,2 +1,2 @@
 *** Variables ***
-&{TESTUSER}     username=xx    password=axx
+&{TESTUSER}     username=ab  password=aa1
